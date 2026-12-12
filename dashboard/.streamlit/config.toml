@@ -1,4 +1,3 @@
-# FIXORA dashboard settings (Streamlit 1.67)
 [theme]
 base = "light"
 primaryColor = "#B8935A"
@@ -10,7 +9,8 @@ textColor = "#0C2038"
 gatherUsageStats = false
 
 [server]
-headless = false
+headless = true
+showEmailPrompt = false
 fileWatcherType = "none"
 
 [client]
