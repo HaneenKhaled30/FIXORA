@@ -10,7 +10,7 @@ textColor = "#0C2038"
 gatherUsageStats = false
 
 [server]
-headless = true
+headless = false
 fileWatcherType = "none"
 
 [client]
