@@ -1,0 +1,39 @@
+{
+  "name": "FIXORA",
+  "dataColors": ["#0C2038", "#2F6FB0", "#E3A33B", "#C9772B", "#7F8FA6", "#6EB1F0", "#DCB884", "#B8935A", "#52C28A", "#B08CF0"],
+  "background": "#FFFFFF",
+  "foreground": "#0C2038",
+  "tableAccent": "#B8935A",
+  "good": "#52C28A",
+  "neutral": "#E3A33B",
+  "bad": "#C9772B",
+  "maximum": "#0C2038",
+  "center": "#E3C08C",
+  "minimum": "#F4EFE4",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#0C2038" },
+    "title": { "fontSize": 13, "fontFace": "Georgia", "color": "#0C2038" },
+    "header": { "fontSize": 12, "fontFace": "Georgia", "color": "#0C2038" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#5B6B80" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E1E5EC" } }, "radius": 14 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#0C2038" } }, "fontFamily": "Georgia", "fontSize": 13, "alignment": "left" }],
+        "visualHeader": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#E7E6EB" } }, "transparency": 0 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "show": true, "fontColor": { "solid": { "color": "#0C2038" } }, "background": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    }
+  }
+}

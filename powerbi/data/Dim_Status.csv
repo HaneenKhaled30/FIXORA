@@ -1,0 +1,8 @@
+Status_Key,Status_Name,Status_Group,Is_Open,Is_Resolved
+1,Open,Open,1,0
+2,Assigned,Open,1,0
+3,Pending,Open,1,0
+4,In Progress,Open,1,0
+5,Started,Open,1,0
+6,Closed,Resolved,0,1
+7,Unspecified,Unknown,0,0

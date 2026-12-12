@@ -1,0 +1,8 @@
+Raw_Value,Status_Name
+open,Open
+assigned,Assigned
+pending,Pending
+in progress,In Progress
+started,Started
+closed,Closed
+unspecified,Unspecified

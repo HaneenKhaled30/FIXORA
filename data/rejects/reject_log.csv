@@ -1,0 +1,3 @@
+Report_ID,Source_System,Source_Row,Rule_ID,Rule_Name,Action,Detail
+63592286,NYC_OPEN_DATA_311_erm2-nwe9,338596,5,Logical date order,REJECTED,closed_date earlier than created_date for a Closed request
+63591237,NYC_OPEN_DATA_311_erm2-nwe9,339062,5,Logical date order,REJECTED,closed_date earlier than created_date for a Closed request

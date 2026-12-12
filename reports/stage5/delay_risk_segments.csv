@@ -1,0 +1,31 @@
+Category_Name,Borough_Name,closed_n,pct_delayed
+Street Light Condition,Staten Island,196,85.2
+Sidewalk / Curb Condition,Staten Island,162,66.7
+Sidewalk / Curb Condition,Queens,845,54.3
+Sidewalk / Curb Condition,Brooklyn,1021,54.0
+Street Light Condition,Brooklyn,633,52.1
+Sidewalk / Curb Condition,Bronx,242,41.3
+Sidewalk / Curb Condition,Manhattan,388,41.0
+Street Light Condition,Bronx,444,34.5
+Street Light Condition,Manhattan,347,34.0
+Street Light Condition,Queens,691,32.1
+"Water, Sewer & Drainage",Queens,2846,19.6
+Traffic Signals & Street Signs,Queens,1511,18.1
+"Water, Sewer & Drainage",Bronx,997,15.2
+Traffic Signals & Street Signs,Bronx,700,14.4
+Waste & Sanitation Condition,Bronx,1524,13.8
+"Water, Sewer & Drainage",Staten Island,741,12.3
+Waste & Sanitation Condition,Brooklyn,3733,9.6
+"Water, Sewer & Drainage",Brooklyn,2618,8.9
+Traffic Signals & Street Signs,Brooklyn,2018,8.8
+Traffic Signals & Street Signs,Staten Island,267,8.6
+Waste & Sanitation Condition,Manhattan,1758,6.8
+Waste & Sanitation Condition,Staten Island,1028,5.4
+Traffic Signals & Street Signs,Manhattan,833,5.4
+"Water, Sewer & Drainage",Manhattan,678,5.3
+Street / Road Condition,Brooklyn,1468,4.4
+Street / Road Condition,Queens,2028,4.1
+Street / Road Condition,Staten Island,680,3.2
+Street / Road Condition,Bronx,553,2.9
+Waste & Sanitation Condition,Queens,2444,2.6
+Street / Road Condition,Manhattan,930,2.6

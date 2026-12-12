@@ -1,0 +1,186 @@
+antecedent,consequent,support,confidence,lift
+DayType=Weekday & Department_Code=DPR,Status=Delayed>7d,0.0124,0.8685,6.0025
+Cat=Sidewalk / Curb Condition & Department_Code=DPR,Status=Delayed>7d,0.0137,0.8607,5.9485
+Department_Code=DPR,Status=Delayed>7d,0.0137,0.8607,5.9485
+Department_Code=DPR & Recurring=NotRecurring,Status=Delayed>7d,0.013,0.8593,5.9387
+Borough=Queens & Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0131,0.5419,3.7452
+Borough=Brooklyn & Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0157,0.5324,3.6793
+Cat=Sidewalk / Curb Condition & Recurring=NotRecurring,Status=Delayed>7d,0.0367,0.5212,3.6022
+Cat=Sidewalk / Curb Condition & Hour=Afternoon_12_17,Status=Delayed>7d,0.0206,0.5127,3.5436
+Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0392,0.5079,3.5104
+Cat=Sidewalk / Curb Condition & DayType=Weekday,Status=Delayed>7d,0.0343,0.5035,3.4801
+Cat=Sidewalk / Curb Condition & Hour=Morning_06_11,Status=Delayed>7d,0.0125,0.4856,3.3562
+Cat=Sidewalk / Curb Condition & Department_Code=DOT,Status=Delayed>7d,0.0255,0.4161,2.8756
+Cat=Street Light Condition & Recurring=NotRecurring,Status=Delayed>7d,0.0242,0.3998,2.7632
+Cat=Street Light Condition & Department_Code=DOT,Status=Delayed>7d,0.0285,0.3873,2.6768
+Cat=Street Light Condition,Status=Delayed>7d,0.0285,0.3873,2.6768
+Cat=Street Light Condition & DayType=Weekday,Status=Delayed>7d,0.024,0.3848,2.6594
+Borough=Queens & Department_Code=DEP,Recurring=Recurring,0.0316,0.3836,1.6648
+"Borough=Queens & Cat=Water, Sewer & Drainage",Recurring=Recurring,0.0316,0.3836,1.6648
+"Borough=Brooklyn & Cat=Water, Sewer & Drainage",Recurring=Recurring,0.0294,0.3799,1.6485
+Borough=Brooklyn & Department_Code=DEP,Recurring=Recurring,0.0294,0.3799,1.6485
+Department_Code=DEP & Hour=Evening_18_23,Recurring=Recurring,0.0156,0.3745,1.6251
+"Cat=Water, Sewer & Drainage & Hour=Evening_18_23",Recurring=Recurring,0.0156,0.3745,1.6251
+"Cat=Water, Sewer & Drainage & DayType=Weekend",Recurring=Recurring,0.0152,0.3658,1.5872
+DayType=Weekend & Department_Code=DEP,Recurring=Recurring,0.0152,0.3658,1.5872
+Department_Code=DEP & Hour=Morning_06_11,Recurring=Recurring,0.0318,0.3584,1.5554
+"Cat=Water, Sewer & Drainage & Hour=Morning_06_11",Recurring=Recurring,0.0318,0.3584,1.5554
+"Cat=Water, Sewer & Drainage",Recurring=Recurring,0.0826,0.3563,1.5462
+"Cat=Water, Sewer & Drainage & Department_Code=DEP",Recurring=Recurring,0.0826,0.3563,1.5462
+Department_Code=DEP,Recurring=Recurring,0.0826,0.3563,1.5462
+"Cat=Water, Sewer & Drainage & DayType=Weekday",Recurring=Recurring,0.0675,0.3542,1.5373
+DayType=Weekday & Department_Code=DEP,Recurring=Recurring,0.0675,0.3542,1.5373
+Department_Code=DEP & Hour=Afternoon_12_17,Recurring=Recurring,0.0326,0.3495,1.5167
+"Cat=Water, Sewer & Drainage & Hour=Afternoon_12_17",Recurring=Recurring,0.0326,0.3495,1.5167
+Borough=Manhattan & Cat=Waste & Sanitation Condition,Recurring=Recurring,0.0165,0.3294,1.4293
+Borough=Manhattan & Department_Code=DSNY,Recurring=Recurring,0.0165,0.3292,1.4285
+"Borough=Bronx & Cat=Water, Sewer & Drainage",Recurring=Recurring,0.0102,0.3269,1.4187
+Borough=Bronx & Department_Code=DEP,Recurring=Recurring,0.0102,0.3269,1.4187
+Department_Code=DOT & Recurring=NotRecurring,Status=Delayed>7d,0.0655,0.2025,1.3996
+Borough=Queens & Department_Code=DEP,Status=Delayed>7d,0.0159,0.1927,1.3316
+"Borough=Queens & Cat=Water, Sewer & Drainage",Status=Delayed>7d,0.0159,0.1927,1.3316
+Borough=Queens & Recurring=NotRecurring,Status=Delayed>7d,0.0401,0.189,1.3064
+Borough=Bronx & Recurring=NotRecurring,Status=Delayed>7d,0.0177,0.1875,1.2957
+Hour=Afternoon_12_17 & Recurring=NotRecurring,Status=Delayed>7d,0.0547,0.1864,1.2881
+Borough=Brooklyn & Department_Code=DOT,Status=Delayed>7d,0.0266,0.1864,1.2879
+Borough=Brooklyn & Recurring=NotRecurring,Status=Delayed>7d,0.0436,0.1812,1.2526
+Department_Code=DOT & Hour=Afternoon_12_17,Status=Delayed>7d,0.0343,0.1804,1.2467
+Hour=Evening_18_23 & Recurring=NotRecurring,Status=Delayed>7d,0.0197,0.1799,1.2435
+DayType=Weekend & Department_Code=DOT,Status=Delayed>7d,0.0124,0.1788,1.2355
+Department_Code=DEP & Recurring=NotRecurring,Status=Delayed>7d,0.0261,0.1785,1.2334
+"Cat=Water, Sewer & Drainage & Recurring=NotRecurring",Status=Delayed>7d,0.0261,0.1785,1.2334
+DayType=Weekday & Recurring=NotRecurring,Status=Delayed>7d,0.1023,0.1769,1.2224
+Department_Code=DOT & Hour=Evening_18_23,Status=Delayed>7d,0.0136,0.1752,1.2111
+Recurring=NotRecurring,Status=Delayed>7d,0.1246,0.1751,1.2098
+Borough=Bronx & Cat=Waste & Sanitation Condition,Recurring=Recurring,0.0121,0.2772,1.2031
+Borough=Bronx & Department_Code=DSNY,Recurring=Recurring,0.0121,0.2767,1.2007
+Borough=Brooklyn & Cat=Traffic Signals & Street Signs,Recurring=Recurring,0.016,0.276,1.1977
+Cat=Waste & Sanitation Condition & Hour=Evening_18_23,Recurring=Recurring,0.0111,0.2738,1.1882
+Department_Code=DOT,Status=Delayed>7d,0.0771,0.1713,1.1836
+Department_Code=DSNY & Hour=Evening_18_23,Recurring=Recurring,0.0111,0.2721,1.1808
+Borough=Manhattan & DayType=Weekday,Recurring=Recurring,0.032,0.2713,1.1773
+Borough=Queens & Department_Code=DOT,Status=Delayed>7d,0.024,0.1702,1.176
+Borough=Manhattan,Recurring=Recurring,0.0388,0.2709,1.1758
+DayType=Weekday & Department_Code=DOT,Status=Delayed>7d,0.0647,0.1699,1.1741
+DayType=Weekday & Hour=Evening_18_23,Recurring=Recurring,0.034,0.2694,1.1689
+Borough=Brooklyn & Hour=Evening_18_23,Recurring=Recurring,0.015,0.2692,1.1682
+Borough=Queens & Hour=Afternoon_12_17,Status=Delayed>7d,0.0217,0.1687,1.1658
+Borough=Staten Island & Recurring=NotRecurring,Status=Delayed>7d,0.0115,0.1682,1.1624
+Borough=Manhattan & Hour=Morning_06_11,Recurring=Recurring,0.0141,0.2668,1.1579
+DayType=Weekend & Recurring=NotRecurring,Status=Delayed>7d,0.0223,0.1672,1.1553
+Hour=Evening_18_23,Recurring=Recurring,0.0427,0.2633,1.1424
+Department_Code=DOT & Hour=Morning_06_11,Status=Delayed>7d,0.0255,0.1634,1.129
+Cat=Traffic Signals & Street Signs & DayType=Weekday,Recurring=Recurring,0.033,0.2587,1.1228
+DayType=Weekday & Recurring=NotRecurring,Status=StillOpen,0.0147,0.0255,1.1224
+Borough=Queens & Cat=Traffic Signals & Street Signs,Recurring=Recurring,0.0111,0.2584,1.1214
+Hour=Morning_06_11 & Recurring=NotRecurring,Status=Delayed>7d,0.0454,0.1622,1.1212
+Cat=Traffic Signals & Street Signs & Department_Code=DOT,Recurring=Recurring,0.0395,0.258,1.1198
+Cat=Traffic Signals & Street Signs,Recurring=Recurring,0.0395,0.258,1.1198
+Borough=Queens & DayType=Weekday,Status=Delayed>7d,0.0393,0.1611,1.1132
+DayType=Weekday & Hour=Afternoon_12_17,Status=Delayed>7d,0.0533,0.1604,1.1083
+Borough=Bronx & DayType=Weekday,Status=Delayed>7d,0.0171,0.1593,1.1009
+Borough=Brooklyn & Hour=Afternoon_12_17,Status=Delayed>7d,0.0224,0.1592,1.1
+Cat=Traffic Signals & Street Signs & Hour=Morning_06_11,Recurring=Recurring,0.0126,0.2521,1.0942
+Hour=Night_00_05,Recurring=Recurring,0.0108,0.2518,1.0928
+Borough=Brooklyn & Hour=Morning_06_11,Recurring=Recurring,0.0313,0.2515,1.0914
+Borough=Queens,Status=Delayed>7d,0.0472,0.1573,1.0869
+Borough=Bronx,Status=Delayed>7d,0.0208,0.1569,1.0845
+Borough=Manhattan & Hour=Afternoon_12_17,Recurring=Recurring,0.0147,0.2496,1.0833
+Recurring=NotRecurring,Status=StillOpen,0.0175,0.0246,1.0828
+Hour=Afternoon_12_17,Status=Delayed>7d,0.0634,0.1565,1.0817
+Department_Code=DOT,Status=StillOpen,0.0109,0.0243,1.0717
+Cat=Waste & Sanitation Condition & DayType=Weekday,Recurring=Recurring,0.0563,0.2448,1.0622
+DayType=Weekday & Department_Code=DSNY,Recurring=Recurring,0.0563,0.2437,1.0578
+Borough=Brooklyn & DayType=Weekday,Recurring=Recurring,0.0657,0.2417,1.0488
+DayType=Weekday,Status=StillOpen,0.0193,0.0237,1.0422
+Borough=Bronx & Hour=Afternoon_12_17,Recurring=Recurring,0.0112,0.2396,1.0399
+Borough=Brooklyn,Recurring=Recurring,0.0798,0.2394,1.0391
+Cat=Waste & Sanitation Condition & Department_Code=DSNY,Recurring=Recurring,0.0718,0.2387,1.0358
+Cat=Waste & Sanitation Condition,Recurring=Recurring,0.0718,0.2387,1.0358
+Department_Code=DSNY,Recurring=Recurring,0.0718,0.2377,1.0316
+Borough=Staten Island & DayType=Weekday,Status=Delayed>7d,0.0111,0.1488,1.0281
+Borough=Staten Island,Status=Delayed>7d,0.0133,0.1487,1.0279
+Cat=Waste & Sanitation Condition & Hour=Afternoon_12_17,Recurring=Recurring,0.0267,0.2361,1.0246
+Borough=Queens & Hour=Evening_18_23,Recurring=Recurring,0.011,0.2359,1.0239
+Department_Code=DSNY & Hour=Afternoon_12_17,Recurring=Recurring,0.0267,0.235,1.02
+Borough=Brooklyn & DayType=Weekday,Status=Delayed>7d,0.04,0.147,1.0162
+DayType=Weekday,Status=Delayed>7d,0.1197,0.1466,1.0133
+Borough=Brooklyn,Status=Delayed>7d,0.0487,0.1462,1.0105
+DayType=Weekend & Hour=Afternoon_12_17,Recurring=Recurring,0.0168,0.2317,1.0055
+DayType=Weekday,Recurring=Recurring,0.1884,0.2308,1.0016
+Borough=Queens & DayType=Weekend,Recurring=Recurring,0.013,0.2307,1.0011
+Borough=Brooklyn & DayType=Weekend,Recurring=Recurring,0.0141,0.2295,0.996
+Cat=Waste & Sanitation Condition & Hour=Morning_06_11,Recurring=Recurring,0.032,0.2292,0.9944
+DayType=Weekend,Recurring=Recurring,0.042,0.2288,0.9928
+Department_Code=DSNY & Hour=Morning_06_11,Recurring=Recurring,0.032,0.2284,0.9912
+Borough=Brooklyn & Cat=Waste & Sanitation Condition,Recurring=Recurring,0.0243,0.2273,0.9865
+DayType=Weekday & Hour=Morning_06_11,Recurring=Recurring,0.0741,0.2272,0.9859
+Borough=Brooklyn & Department_Code=DSNY,Recurring=Recurring,0.0243,0.2269,0.9847
+Cat=Traffic Signals & Street Signs & Hour=Afternoon_12_17,Recurring=Recurring,0.0141,0.2268,0.9844
+Borough=Bronx & DayType=Weekday,Recurring=Recurring,0.0243,0.2266,0.9834
+Hour=Morning_06_11,Recurring=Recurring,0.0884,0.2265,0.9827
+Cat=Traffic Signals & Street Signs & Recurring=NotRecurring,Status=Delayed>7d,0.0149,0.1417,0.9795
+Borough=Brooklyn & Hour=Morning_06_11,Status=Delayed>7d,0.0175,0.1411,0.9749
+Hour=Evening_18_23,Status=Delayed>7d,0.0228,0.1409,0.974
+Borough=Bronx,Recurring=Recurring,0.0297,0.224,0.9721
+DayType=Weekend & Hour=Morning_06_11,Recurring=Recurring,0.0143,0.2227,0.9665
+Borough=Queens & Hour=Morning_06_11,Recurring=Recurring,0.0253,0.2224,0.9651
+DayType=Weekend & Hour=Afternoon_12_17,Status=Delayed>7d,0.0101,0.1389,0.9603
+Borough=Queens & Hour=Morning_06_11,Status=Delayed>7d,0.0158,0.1389,0.9602
+Department_Code=DEP & Hour=Afternoon_12_17,Status=Delayed>7d,0.0129,0.1388,0.959
+"Cat=Water, Sewer & Drainage & Hour=Afternoon_12_17",Status=Delayed>7d,0.0129,0.1388,0.959
+Borough=Queens,Recurring=Recurring,0.0662,0.2206,0.9571
+DayType=Weekday & Hour=Morning_06_11,Status=Delayed>7d,0.0451,0.1384,0.9566
+Borough=Manhattan & Department_Code=DOT,Recurring=Recurring,0.016,0.2197,0.9534
+Cat=Waste & Sanitation Condition & DayType=Weekend,Recurring=Recurring,0.0155,0.2189,0.9498
+Hour=Afternoon_12_17,Recurring=Recurring,0.0886,0.2189,0.9498
+Borough=Queens & DayType=Weekday,Recurring=Recurring,0.0532,0.2182,0.947
+DayType=Weekend & Department_Code=DSNY,Recurring=Recurring,0.0155,0.2181,0.9464
+Borough=Brooklyn & Hour=Afternoon_12_17,Recurring=Recurring,0.0307,0.2179,0.9455
+DayType=Weekend,Status=Delayed>7d,0.025,0.1362,0.941
+DayType=Weekday & Hour=Afternoon_12_17,Recurring=Recurring,0.0718,0.2161,0.9377
+Hour=Morning_06_11,Status=Delayed>7d,0.0526,0.1348,0.9319
+DayType=Weekday & Department_Code=DEP,Status=Delayed>7d,0.0256,0.1344,0.9289
+"Cat=Water, Sewer & Drainage & DayType=Weekday",Status=Delayed>7d,0.0256,0.1344,0.9289
+DayType=Weekday & Hour=Evening_18_23,Status=Delayed>7d,0.017,0.1343,0.9284
+"Cat=Water, Sewer & Drainage & Department_Code=DEP",Status=Delayed>7d,0.0304,0.1312,0.9067
+"Cat=Water, Sewer & Drainage",Status=Delayed>7d,0.0304,0.1312,0.9067
+Department_Code=DEP,Status=Delayed>7d,0.0304,0.1312,0.9067
+Borough=Queens & Hour=Afternoon_12_17,Recurring=Recurring,0.0268,0.208,0.9026
+Department_Code=DOT & Hour=Evening_18_23,Recurring=Recurring,0.0159,0.205,0.8896
+Department_Code=DEP & Hour=Morning_06_11,Status=Delayed>7d,0.0113,0.1275,0.8811
+"Cat=Water, Sewer & Drainage & Hour=Morning_06_11",Status=Delayed>7d,0.0113,0.1275,0.8811
+Borough=Manhattan & Recurring=NotRecurring,Status=Delayed>7d,0.0117,0.1212,0.8376
+Borough=Bronx & Hour=Morning_06_11,Recurring=Recurring,0.0102,0.1885,0.8178
+Cat=Traffic Signals & Street Signs & Department_Code=DOT,Status=Delayed>7d,0.0177,0.1154,0.7973
+Cat=Traffic Signals & Street Signs,Status=Delayed>7d,0.0177,0.1154,0.7973
+Borough=Brooklyn & Department_Code=DOT,Recurring=Recurring,0.0258,0.1806,0.7837
+Cat=Traffic Signals & Street Signs & DayType=Weekday,Status=Delayed>7d,0.0144,0.1124,0.7771
+Borough=Staten Island & DayType=Weekday,Recurring=Recurring,0.0132,0.1774,0.77
+Borough=Staten Island,Recurring=Recurring,0.0158,0.1774,0.7698
+Borough=Queens & Cat=Waste & Sanitation Condition,Recurring=Recurring,0.0124,0.1762,0.7648
+Borough=Queens & Department_Code=DSNY,Recurring=Recurring,0.0124,0.1751,0.7599
+DayType=Weekday & Department_Code=DOT,Recurring=Recurring,0.064,0.1679,0.7288
+Department_Code=DOT,Recurring=Recurring,0.0752,0.1672,0.7254
+DayType=Weekend & Department_Code=DOT,Recurring=Recurring,0.0113,0.1628,0.7064
+Borough=Manhattan & DayType=Weekday,Status=Delayed>7d,0.0119,0.1009,0.6973
+Borough=Manhattan,Status=Delayed>7d,0.0142,0.0994,0.6873
+Borough=Queens & Department_Code=DOT,Recurring=Recurring,0.0219,0.1553,0.6738
+Department_Code=DOT & Hour=Morning_06_11,Recurring=Recurring,0.0242,0.155,0.6726
+Department_Code=DOT & Hour=Afternoon_12_17,Recurring=Recurring,0.029,0.1528,0.6633
+Borough=Brooklyn & Department_Code=DSNY,Status=Delayed>7d,0.0103,0.0958,0.6621
+Borough=Brooklyn & Cat=Waste & Sanitation Condition,Status=Delayed>7d,0.0102,0.0955,0.6597
+Cat=Waste & Sanitation Condition & Recurring=NotRecurring,Status=Delayed>7d,0.0199,0.0879,0.6072
+Department_Code=DSNY & Recurring=NotRecurring,Status=Delayed>7d,0.0199,0.0879,0.6072
+Cat=Street / Road Condition & DayType=Weekday,Recurring=Recurring,0.0181,0.1311,0.5688
+Cat=Street / Road Condition & Department_Code=DOT,Recurring=Recurring,0.0213,0.131,0.5686
+Cat=Street / Road Condition,Recurring=Recurring,0.0213,0.13,0.5643
+Department_Code=DSNY & Hour=Morning_06_11,Status=Delayed>7d,0.0113,0.0807,0.5576
+Cat=Waste & Sanitation Condition & Hour=Morning_06_11,Status=Delayed>7d,0.0111,0.0795,0.5495
+Department_Code=DSNY,Status=Delayed>7d,0.0235,0.0777,0.537
+Cat=Waste & Sanitation Condition & Department_Code=DSNY,Status=Delayed>7d,0.023,0.0764,0.5281
+Cat=Waste & Sanitation Condition,Status=Delayed>7d,0.023,0.0764,0.5281
+DayType=Weekday & Department_Code=DSNY,Status=Delayed>7d,0.017,0.0737,0.509
+Cat=Waste & Sanitation Condition & DayType=Weekday,Status=Delayed>7d,0.0166,0.0722,0.4992
+DayType=Weekday & Recurring=Recurring,Status=Delayed>7d,0.0119,0.0634,0.4381
+Recurring=Recurring,Status=Delayed>7d,0.0139,0.0602,0.4162

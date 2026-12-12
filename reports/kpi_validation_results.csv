@@ -1,0 +1,11 @@
+kpi_query,result
+K1_total_reported_issues,total_reported_issues | 35164
+K2_open_issues,open_issues | 797
+K3_resolved_issues,resolved_issues | 34366
+K4_issue_resolution_rate_pct,resolution_rate_pct | 97.73
+K5_avg_resolution_time_days,avg_resolution_days | 7.86
+K6_avg_resolution_time_by_category,"category_name,resolved_issues,avg_resolution_days | Street Light Condition,2323,36.12 | Sidewalk / Curb Condition,2658,22.23 | Traffic Signals & Street Signs,5348,7.37 | ""Water, Sewer & Drainage"",7881,5.46 | Waste & Sanitation Condition,10490,2.81 | Street / Road Condition,5666,2.7"
+K7_issues_per_borough,"borough_name,issues,share_pct | Brooklyn,11723,33.34 | Queens,10555,30.02 | Manhattan,5038,14.33 | Bronx,4665,13.27 | Staten Island,3140,8.93 | Unspecified,43,0.12"
+K8_recurring_issue_rate_pct,"issues_with_known_location,recurring_issues,recurring_issue_rate_pct | 33130,8103,24.46"
+K9_resolved_within_7_days_pct,"resolved_with_duration,resolved_within_7_days_pct | 34366,85.19"
+K10_department_performance,"department_code,issues,resolved_issues,resolution_rate_pct,avg_resolution_days,resolved_within_7_days_pct | DEP,8156,7881,96.63,5.46,86.42 | DOT,15830,15445,97.57,10.85,82.45 | DPR,560,507,90.54,58.67,4.93 | DSNY,10618,10533,99.2,2.83,92.17"

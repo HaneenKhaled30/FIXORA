@@ -1,0 +1,22 @@
+|--- cat__Category_Code_SIDE <= 0.50
+|   |--- cat__Complaint_Type_Street Light Condition <= 0.50
+|   |   |--- cat__Descriptor_Top_No Parking, Standing, Stopping <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Descriptor_Top_No Parking, Standing, Stopping >  0.50
+|   |   |   |--- class: 1
+|   |--- cat__Complaint_Type_Street Light Condition >  0.50
+|   |   |--- cat__Borough_Name_Staten Island <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Borough_Name_Staten Island >  0.50
+|   |   |   |--- class: 1
+|--- cat__Category_Code_SIDE >  0.50
+|   |--- cat__Complaint_Type_Sidewalk Condition <= 0.50
+|   |   |--- cat__Descriptor_Top_Broken Curb <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- cat__Descriptor_Top_Broken Curb >  0.50
+|   |   |   |--- class: 1
+|   |--- cat__Complaint_Type_Sidewalk Condition >  0.50
+|   |   |--- cat__Day_Name_Monday <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Day_Name_Monday >  0.50
+|   |   |   |--- class: 1

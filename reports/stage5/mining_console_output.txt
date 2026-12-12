@@ -1,0 +1,131 @@
+Feature table: 35,164 rows x 26 columns
+Labelled: 34,366   delayed: 5,088 (14.8%)   -> imbalanced, so accuracy alone is misleading
+Train 25,774   Test 8,592
+                          Model CV ROC-AUC (train, 5-fold)  Test ROC-AUC  Test PR-AUC  Precision  Recall    F1  Accuracy
+Baseline (always 'not delayed')            0.500 +/- 0.000         0.500        0.148      0.000   0.000 0.000     0.852
+            Logistic regression            0.853 +/- 0.008         0.851        0.559      0.347   0.770 0.479     0.752
+        Decision tree (depth 6)            0.811 +/- 0.007         0.810        0.496      0.258   0.876 0.398     0.609
+                  Random forest            0.893 +/- 0.007         0.893        0.659      0.454   0.790 0.577     0.828
+              Gradient boosting            0.896 +/- 0.006         0.895        0.673      0.792   0.416 0.545     0.897
+
+PR-AUC of a random classifier = prevalence = 0.148
+Best model by test ROC-AUC: Gradient boosting
+Confusion matrix (Gradient boosting): TN=7,181 FP=139 FN=743 TP=529
+
+Permutation importance (drop in test ROC-AUC):
+ Descriptor_Top      0.1069
+Complaint_Type      0.0873
+Category_Code       0.0831
+Day_Of_Month        0.0236
+Borough_Name        0.0226
+Is_Recurring_Cat    0.0151
+Longitude           0.0150
+Latitude            0.0125
+Day_Name            0.0054
+Department_Code     0.0022
+Report_Hour         0.0022
+Hour_Band           0.0006
+Is_Weekend          0.0003
+dtype: float64
+                                   Setting     n  Test ROC-AUC  Test PR-AUC
+                  All features (reference) 34366         0.895        0.673
+                    Category + agency only 34366         0.752        0.398
+               Category + agency + borough 34366         0.782        0.466
+           Where/when only (no issue type) 34366         0.609        0.205
+All features, same-minute closures removed 33294         0.897        0.692
+|--- cat__Category_Code_SIDE <= 0.50
+|   |--- cat__Complaint_Type_Street Light Condition <= 0.50
+|   |   |--- cat__Descriptor_Top_No Parking, Standing, Stopping <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Descriptor_Top_No Parking, Standing, Stopping >  0.50
+|   |   |   |--- class: 1
+|   |--- cat__Complaint_Type_Street Light Condition >  0.50
+|   |   |--- cat__Borough_Name_Staten Island <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Borough_Name_Staten Island >  0.50
+|   |   |   |--- class: 1
+|--- cat__Category_Code_SIDE >  0.50
+|   |--- cat__Complaint_Type_Sidewalk Condition <= 0.50
+|   |   |--- cat__Descriptor_Top_Broken Curb <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- cat__Descriptor_Top_Broken Curb >  0.50
+|   |   |   |--- class: 1
+|   |--- cat__Complaint_Type_Sidewalk Condition >  0.50
+|   |   |--- cat__Day_Name_Monday <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__Day_Name_Monday >  0.50
+|   |   |   |--- class: 1
+
+
+Highest-risk segments (>= 100 closed):
+                                          closed_n  pct_delayed
+Category_Name             Borough_Name                        
+Street Light Condition    Staten Island       196         85.2
+Sidewalk / Curb Condition Staten Island       162         66.7
+                          Queens              845         54.3
+                          Brooklyn           1021         54.0
+Street Light Condition    Brooklyn            633         52.1
+Sidewalk / Curb Condition Bronx               242         41.3
+                          Manhattan           388         41.0
+Street Light Condition    Bronx               444         34.5
+DBSCAN (eps = 150 m, min_samples = 25): 68 hot spots, 9.2% of located requests inside a hot spot, noise 90.8%
+Silhouette (random sample of 3,060 clustered points, haversine; noise excluded, so optimistic): 0.809
+         requests    lat    lon    borough                   main_category            main_complaint  pct_recurring  median_days  main_category_share_pct
+Cluster                                                                                                                                                  
+9             281  40.65 -74.01   Brooklyn         Water, Sewer & Drainage              Water System          44.48         0.05                    63.70
+1             129  40.86 -73.90      Bronx    Waste & Sanitation Condition           Illegal Dumping          58.14         2.46                    83.72
+30             94  40.68 -73.96   Brooklyn         Water, Sewer & Drainage              Water System          68.09         0.01                    76.60
+6              93  40.83 -73.93      Bronx    Waste & Sanitation Condition        Sidewalk Condition          51.61         1.10                    34.41
+12             83  40.84 -73.95  Manhattan    Waste & Sanitation Condition           Dirty Condition          73.49         0.77                    81.93
+19             81  40.77 -73.92     Queens  Traffic Signals & Street Signs  Traffic Signal Condition          56.79         0.14                    67.90
+15             79  40.76 -73.93     Queens         Water, Sewer & Drainage              Water System          45.57         1.12                    35.44
+2              61  40.75 -74.00  Manhattan    Waste & Sanitation Condition           Dirty Condition          73.77         0.43                    85.25
+21             61  40.64 -74.01   Brooklyn         Water, Sewer & Drainage              Water System          42.62         0.66                    40.98
+10             60  40.73 -73.82     Queens         Water, Sewer & Drainage              Water System          65.00         0.03                    85.00
+ZIP codes with >= 50 requests: 165 (of 196)
+Silhouette by k: {2: 0.129, 3: 0.132, 4: 0.122, 5: 0.13, 6: 0.117, 7: 0.121, 8: 0.126}
+Chosen k = 3 (best silhouette 0.132)
+Segment                             0      1      2
+zips                             17.0   88.0   60.0
+avg_requests                    170.8  216.3  202.0
+pct_delayed                      19.5   13.5   14.7
+median_days                       1.7    1.2    1.1
+pct_recurring                    16.7   24.6   24.5
+pct_open                          5.2    1.8    2.0
+Sidewalk / Curb Condition         7.0    8.8    6.6
+Street / Road Condition          15.5   14.0   19.8
+Street Light Condition           16.7    5.8    7.1
+Traffic Signals & Street Signs   12.8   17.4   11.2
+Waste & Sanitation Condition     25.6   36.5   23.4
+Water, Sewer & Drainage          22.4   17.6   31.9
+
+Boroughs per segment:
+ Borough_Name  Bronx  Brooklyn  Manhattan  Queens  Staten Island
+Segment                                                        
+0                 8         1          2       5              1
+1                11        30         25      18              4
+2                 6         7          9      31              7
+Items: 26   frequent itemsets (support >= 1%): 895
+Rules with consequent Delayed / Recurring / StillOpen: 185   strong (lift >= 1.5, conf >= 0.3): 22
+
+== Recurring=Recurring (base rate among all 35,164 requests: 23.0%) ==
+                                antecedent          consequent  support  confidence  lift  n_requests
+      Borough=Queens & Department_Code=DEP Recurring=Recurring    0.032       0.384 1.665        1111
+    Borough=Brooklyn & Department_Code=DEP Recurring=Recurring    0.029       0.380 1.648        1034
+  Department_Code=DEP & Hour=Evening_18_23 Recurring=Recurring    0.016       0.374 1.625         549
+     DayType=Weekend & Department_Code=DEP Recurring=Recurring    0.015       0.366 1.587         534
+  Department_Code=DEP & Hour=Morning_06_11 Recurring=Recurring    0.032       0.358 1.555        1119
+                       Department_Code=DEP Recurring=Recurring    0.083       0.356 1.546        2906
+     DayType=Weekday & Department_Code=DEP Recurring=Recurring    0.067       0.354 1.537        2372
+Department_Code=DEP & Hour=Afternoon_12_17 Recurring=Recurring    0.033       0.349 1.517        1146
+
+== Status=Delayed>7d (base rate among all 35,164 requests: 14.5%) ==
+                                            antecedent        consequent  support  confidence  lift  n_requests
+                 DayType=Weekday & Department_Code=DPR Status=Delayed>7d    0.012       0.869 6.003         436
+                                   Department_Code=DPR Status=Delayed>7d    0.014       0.861 5.949         482
+          Department_Code=DPR & Recurring=NotRecurring Status=Delayed>7d    0.013       0.859 5.939         458
+        Borough=Queens & Cat=Sidewalk / Curb Condition Status=Delayed>7d    0.013       0.542 3.745         459
+      Borough=Brooklyn & Cat=Sidewalk / Curb Condition Status=Delayed>7d    0.016       0.532 3.679         551
+Cat=Sidewalk / Curb Condition & Recurring=NotRecurring Status=Delayed>7d    0.037       0.521 3.602        1290
+  Cat=Sidewalk / Curb Condition & Hour=Afternoon_12_17 Status=Delayed>7d    0.021       0.513 3.544         725
+                         Cat=Sidewalk / Curb Condition Status=Delayed>7d    0.039       0.508 3.510        1377

@@ -1,0 +1,41 @@
+Insight_ID,Evidence,Source
+I-01,"Requests by category: Waste & Sanitation 10,575 (30.1%); Water & Drainage 8,156 (23.2%); Street / Road 5,752 (16.4%); Traffic Signals 5,383 (15.3%); Sidewalk / Curb 2,711 (7.7%); Street Light 2,587 (7.4%)",reports/stage4/eda_console_output.txt
+I-01,"Total reported issues (K1): 35,164",reports/kpi_validation_results.md
+I-02,"Requests per borough (K7): Brooklyn 11,723; Queens 10,555; Manhattan 5,038; Bronx 4,665; Staten Island 3,140; Unspecified 43",database/kpi_validation_queries.sql
+I-03,"Peak hour, 07:00-16:59 share, weekday averages",reports/stage4/eda_console_output.txt
+I-03,Hour and weekday figures recomputed from the Stage 4 feature table (same values as the Stage 4 output),data/mining/mining_features.csv
+I-04,"Delayed over 7 days among closed requests: 14.8% (5,088 / 34,366)",reports/data_sufficiency_report.md
+I-04,"Delayed over 7 days among all requests: 14.5% (5,088 / 35,164; the basis used for association-rule support)",reports/stage5/mining_console_output.txt
+I-04,"Median 26.77 hours; 90th percentile 239 hours; 1,665 requests took more than 30 days and 588 more than 90 days",reports/stage4/eda_console_output.txt
+I-05,"Closed requests, median days and share delayed by category: Sidewalk / Curb n=2,658, median 7.15 d, 51.8%; Street Light n=2,323, median 5.96 d, 43.1%; Water & Drainage n=7,881, median 0.12 d, 13.6%; Traffic Signals n=5,348, median 0.22 d, 11.6%; Waste & Sanitation n=10,490, median 1.56 d, 7.7%; Street / Road n=5,666, median 1.01 d, 3.7%",reports/stage4/resolution_by_category_name.csv
+I-05,"Delayed requests in the two categories: 2,379 of 5,088",data/mining/mining_features.csv
+I-06,"DPR: 507 closed, 95.1% delayed, median 41.97 days",reports/stage4/resolution_by_department_code.csv
+I-06,"Rule 'Department_Code=DPR -> Delayed over 7 days': confidence 0.86, lift 5.95",reports/stage5/association_rules_all_target_rules.csv
+I-06,"Sidewalk / Curb closed requests: DOT 2,151, DPR 507",data/mining/mining_features.csv
+I-07,"DOT Sidewalk / Curb: 2,151 closed, 41.6% delayed",data/mining/mining_features.csv
+I-07,"DOT overall: 15,445 closed, 17.6% delayed",reports/stage4/resolution_by_department_code.csv
+I-08,"Kruskal-Wallis on log duration: epsilon-squared: complaint type 0.354, category 0.244, agency 0.126, borough 0.002, hour band 0.005, weekday 0.005",reports/stage4/statistical_tests.csv
+I-08,"Chi-square on delayed, Cramer's V: category 0.396, agency 0.300, borough 0.056",reports/stage4/statistical_tests.csv
+I-08,Robustness: where/when only versus all features,reports/stage5/classification_robustness.csv
+I-09,"Highest delay share: Street Light - Staten Island 85.2% (n=196); Sidewalk / Curb - Staten Island 66.7% (n=162); Sidewalk / Curb - Queens 54.3% (n=845); Sidewalk / Curb - Brooklyn 54.0% (n=1,021); Street Light - Brooklyn 52.1% (n=633)",reports/stage5/delay_risk_segments.csv
+I-09,"Most delayed requests: Water & Drainage - Queens 558 of 2,846; Sidewalk / Curb - Brooklyn 551 of 1,021; Sidewalk / Curb - Queens 459 of 845",reports/stage5/delay_risk_segments.csv
+I-10,"Same-minute closures by agency: DEP 9.4%, DOT 2.1%, DPR 0.0%, DSNY 0.0%",reports/stage4/eda_console_output.txt
+I-10,"Removing them leaves 33,294 closed requests and moves the test ROC-AUC from 0.8947 to 0.8970",reports/stage5/classification_robustness.csv
+I-11,Recurring share by category and borough,reports/stage4/eda_console_output.txt
+I-11,"Recurring: 8,103 of 33,130 (K8)",reports/kpi_validation_results.md
+I-11,"Recurring requests are more often delayed (chi-square, Cramer's V 0.142)",reports/stage4/statistical_tests.csv
+I-12,"Daily recurrence rate: 1 Jan 3.0%, 3 Jan 9.1%, 7 Jan 15.2%, 14 Jan 24.4%, 21 Jan 27.9%, 31 Jan 41.1%",data/mining/mining_features.csv
+I-12,"Definition of the recurrence flag: same category, same grid cell (about 100 m), closed within the previous 30 days",README.md
+I-13,"Open share by category: Street Light 10.20%, Water & Drainage 3.37%, Sidewalk / Curb 1.92%, Street / Road 1.50%, Waste & Sanitation 0.80%, Traffic Signals 0.65%",reports/stage4/eda_console_output.txt
+I-13,"Open requests by category: Sidewalk / Curb 52, Street / Road 86, Street Light 264, Traffic Signals 35, Waste & Sanitation 85, Water & Drainage 275",data/mining/mining_features.csv
+I-14,"Hotspots by main category: Water & Drainage 34, Waste & Sanitation 22, Traffic Signals 5, Street / Road 4, Street Light 3",reports/stage5/spatial_hotspots_dbscan.csv
+I-14,"Hotspots by borough: Queens 24, Brooklyn 23, Manhattan 12, Bronx 7, Staten Island 2",reports/stage5/spatial_hotspots_dbscan.csv
+I-14,DBSCAN settings and the share of located requests inside hotspots,reports/stage5/mining_console_output.txt
+I-15,Model comparison on the test set,reports/stage5/classification_model_comparison.csv
+I-15,Permutation importance (drop in test ROC-AUC),reports/stage5/classification_permutation_importance.csv
+I-15,Robustness settings,reports/stage5/classification_robustness.csv
+I-16,ZIP segmentation silhouette,reports/stage5/mining_console_output.txt
+I-16,Strong rules: 22 of 185 target rules,reports/stage5/association_rules_strong.csv
+I-16,"Base rates among all 35,164 requests: delayed 14.5%, recurring 23.0%",reports/stage5/mining_console_output.txt
+I-17,"Severity, cost, duplicate and text analyses are not possible; the data are not enough for long-term trends",reports/data_sufficiency_report.md
+I-17,Targets for the indicators were intentionally not set,docs/stage1_report.md

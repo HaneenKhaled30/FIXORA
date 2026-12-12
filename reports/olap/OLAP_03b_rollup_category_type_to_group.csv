@@ -1,0 +1,12 @@
+level_name,member,requests,closed,resolution_pct,avg_days
+Category Group,Sanitation,10575,10490,99.2,2.81
+Category Group,Roads & Pavement,8463,8324,98.36,8.94
+Category Group,Water & Drainage,8156,7881,96.63,5.46
+Category Group,Lighting & Signals,7970,7671,96.25,16.08
+Category,Waste & Sanitation Condition,10575,10490,99.2,2.81
+Category,"Water, Sewer & Drainage",8156,7881,96.63,5.46
+Category,Street / Road Condition,5752,5666,98.5,2.7
+Category,Traffic Signals & Street Signs,5383,5348,99.35,7.37
+Category,Sidewalk / Curb Condition,2711,2658,98.05,22.23
+Category,Street Light Condition,2587,2323,89.8,36.12
+All,ALL,35164,34366,97.73,7.86

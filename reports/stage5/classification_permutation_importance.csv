@@ -1,0 +1,14 @@
+,auc_drop
+Descriptor_Top,0.1069
+Complaint_Type,0.0873
+Category_Code,0.0831
+Day_Of_Month,0.0236
+Borough_Name,0.0226
+Is_Recurring_Cat,0.0151
+Longitude,0.015
+Latitude,0.0125
+Day_Name,0.0054
+Department_Code,0.0022
+Report_Hour,0.0022
+Hour_Band,0.0006
+Is_Weekend,0.0003

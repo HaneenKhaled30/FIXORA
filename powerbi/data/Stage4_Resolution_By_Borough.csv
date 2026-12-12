@@ -1,0 +1,7 @@
+Borough_Name,closed,mean_days,median_days,p90_days,pct_delayed_7d
+Bronx,4460,8.85,1.22,11.94,16.41
+Staten Island,3074,7.63,1.15,9.62,15.19
+Queens,10365,8.6,1.14,12.9,16.02
+Brooklyn,11491,7.26,1.13,9.87,14.92
+Manhattan,4934,6.87,0.91,7.02,10.15
+Unspecified,42,16.39,0.86,51.97,33.33

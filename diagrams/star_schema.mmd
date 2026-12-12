@@ -1,0 +1,68 @@
+erDiagram
+    DIM_DATE ||--o{ FACT_URBAN_ISSUES : "report date"
+    DIM_DATE ||--o{ FACT_URBAN_ISSUES : "resolution date"
+    DIM_LOCATION ||--o{ FACT_URBAN_ISSUES : "occurs at"
+    DIM_ISSUE_CATEGORY ||--o{ FACT_URBAN_ISSUES : "classified as"
+    DIM_STATUS ||--o{ FACT_URBAN_ISSUES : "has status"
+    DIM_DEPARTMENT ||--o{ FACT_URBAN_ISSUES : "handled by"
+
+    FACT_URBAN_ISSUES {
+        int Issue_Key PK
+        varchar Report_ID UK
+        int Report_Date_Key FK
+        int Resolution_Date_Key FK
+        int Location_Key FK
+        int Category_Key FK
+        int Status_Key FK
+        int Department_Key FK
+        decimal Report_Latitude
+        decimal Report_Longitude
+        timestamp Reported_Time
+        timestamp Resolved_Time
+        smallint Report_Hour
+        int Issue_Count
+        decimal Resolution_Duration_Hours
+        smallint Is_Recurring
+    }
+    DIM_DATE {
+        int Date_Key PK
+        date Full_Date
+        smallint Day_Of_Month
+        varchar Day_Name
+        smallint Week_Of_Year
+        smallint Month_Number
+        varchar Month_Name
+        smallint Quarter
+        smallint Year
+        smallint Is_Weekend
+        varchar Season
+    }
+    DIM_LOCATION {
+        int Location_Key PK
+        varchar Grid_Cell_ID
+        decimal Cell_Center_Latitude
+        decimal Cell_Center_Longitude
+        varchar Incident_Zip
+        varchar Borough_Name
+        varchar City_Name
+    }
+    DIM_ISSUE_CATEGORY {
+        int Category_Key PK
+        varchar Category_Code
+        varchar Category_Name
+        varchar Category_Group
+        varchar Complaint_Type
+        varchar Descriptor
+    }
+    DIM_STATUS {
+        int Status_Key PK
+        varchar Status_Name UK
+        varchar Status_Group
+        smallint Is_Open
+        smallint Is_Resolved
+    }
+    DIM_DEPARTMENT {
+        int Department_Key PK
+        varchar Department_Code UK
+        varchar Department_Name
+    }

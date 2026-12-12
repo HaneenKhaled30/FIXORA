@@ -1,0 +1,43 @@
+flowchart LR
+    subgraph SRC[Sources - real data]
+        A1[nyc311_erm2-nwe9_2025-01_raw.csv<br/>NYC Open Data, 348,241 records]
+        A3[reference CSV files<br/>category scope map, status, borough]
+    end
+    subgraph EXT[Extract - extract.py, profile_source.py]
+        B1[Verify 12 columns, record count,<br/>keys, date coverage]
+        B2[Read all values as text]
+    end
+    subgraph TRF[Transform - transform.py]
+        C1[Standardize text<br/>drop duplicate keys]
+        C2[Scope filter: complaint type<br/>to FIXORA category]
+        C3[Validate dates, coordinates,<br/>borough, ZIP, status, agency]
+        C4[Status / closed_date rules<br/>resolution duration]
+        C5[Grid cell, recurrence flag,<br/>outlier flags]
+        C1 --> C2 --> C3 --> C4 --> C5
+    end
+    subgraph OUT[Outputs]
+        D1[(fixora_issues_cleaned.csv)]
+        D2[(reject_log.csv)]
+        D3[(transform_audit_log.csv)]
+        D4[(out_of_scope_summary.csv)]
+    end
+    subgraph LD[Load - load.py]
+        E1[1. DDL: create tables]
+        E2[2. Seed Dim_Status, Dim_Date row 0]
+        E3[3. Dim_Date calendar]
+        E4[4. Dim_Location, Dim_Issue_Category,<br/>Dim_Department]
+        E5[5. Fact_Urban_Issues<br/>surrogate key lookup]
+        E1 --> E2 --> E3 --> E4 --> E5
+    end
+    F[(Data warehouse<br/>star schema)]
+    G[Validation and reports<br/>integrity checks, KPI queries,<br/>data quality, sufficiency, ETL execution]
+    A1 --> B1 --> B2
+    A3 --> C2
+    B2 --> C1
+    C5 --> D1
+    C5 --> D2
+    C5 --> D3
+    C2 --> D4
+    D1 --> E1
+    E5 --> F
+    F --> G

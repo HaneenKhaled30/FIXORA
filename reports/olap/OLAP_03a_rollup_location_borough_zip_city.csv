@@ -1,0 +1,8 @@
+Borough_Name,Incident_Zip,requests,avg_days
+Brooklyn,ALL,11723,7.26
+Queens,ALL,10555,8.6
+Manhattan,ALL,5038,6.87
+Bronx,ALL,4665,8.85
+Staten Island,ALL,3140,7.63
+Unspecified,ALL,43,16.39
+ALL,ALL,35164,7.86

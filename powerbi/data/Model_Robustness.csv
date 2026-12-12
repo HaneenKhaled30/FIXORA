@@ -1,0 +1,6 @@
+Setting,n,Test ROC-AUC,Test PR-AUC
+All features (reference),34366,0.8947,0.6729
+Category + agency only,34366,0.7521,0.3977
+Category + agency + borough,34366,0.7816,0.4662
+Where/when only (no issue type),34366,0.609,0.2053
+"All features, same-minute closures removed",33294,0.897,0.6919

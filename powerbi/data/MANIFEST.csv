@@ -1,0 +1,23 @@
+file,rows,columns,sha256,kind,origin
+Dim_Date.csv,731,11,06d4e0f359ec90e0f0ba88eed0ee7864e41a11a8c79b59afb4eda4064420615d,warehouse table,"database/fixora_dw.sqlite, table Dim_Date"
+Dim_Location.csv,17705,7,6f635988af9ecf2afbd9e876ac4c62845c5e0bee64b007f7afb3edfba2011b5b,warehouse table,"database/fixora_dw.sqlite, table Dim_Location"
+Dim_Issue_Category.csv,273,6,e1a530e8c09d44d6bc612adca86c5b5786ebfe61ba6edd9f1ed797cb56c9eae2,warehouse table,"database/fixora_dw.sqlite, table Dim_Issue_Category"
+Dim_Status.csv,7,5,827a9e5edf54654754a434288a3f972976ad69e7a384092167ad58c377e70277,warehouse table,"database/fixora_dw.sqlite, table Dim_Status"
+Dim_Department.csv,4,3,6b3fcb48f8fc51633b45e5940abb72a2f7635ea0e00a0ed977c6df9c798db73a,warehouse table,"database/fixora_dw.sqlite, table Dim_Department"
+Fact_Urban_Issues.csv,35164,16,b30ac4f15159710ae7f9810d48e3c50642ed3d3791dfdac926e5577f15095f95,warehouse table,"database/fixora_dw.sqlite, table Fact_Urban_Issues"
+Category_Short_Names.csv,6,2,6f39483c3a560c84e77d2e794d271d8ceac36ee0899fd3f479e71516595a3ab4,helper table,distinct Category_Name of Dim_Issue_Category + approved short names (D25)
+Borough_List.csv,6,1,142afe9b74cc9326ade3020396b18fb4a1793767f2dfbd07c7119e25f4c6626f,helper table,distinct Borough_Name of Dim_Location
+Hotspots_DBSCAN.csv,68,10,eb5d2eb91a9f0a10d6744fba8dfce88b3f6889fae5151729e4d9392e15d6c99f,saved result (byte-identical copy),reports/stage5/spatial_hotspots_dbscan.csv
+Model_Comparison.csv,5,8,c81faf598ec850c317bcfc9e44eb1b4c70485def64f81ed29fe666393bf15b32,saved result (byte-identical copy),reports/stage5/classification_model_comparison.csv
+Model_Robustness.csv,5,4,2dbfbd98e655469c8138a708aa9e2436907aafc2f4c286710687ebd9ac5c9043,saved result (byte-identical copy),reports/stage5/classification_robustness.csv
+Risk_Segments.csv,30,4,5e52e73cfddb12b300aa9e752b03f5910eeabcbb607391f52d07107dfd5c6eea,saved result (byte-identical copy),reports/stage5/delay_risk_segments.csv
+Rules_Strong.csv,22,6,688152c9582a35bf5e8487c8bac4b15c18ec33e604b768e1a219780b26043c98,saved result (byte-identical copy),reports/stage5/association_rules_strong.csv
+Rules_All_Target.csv,185,5,7135b6361c2b38f385606abde8eb9b321ffe975c74dc231460f31829ef68cc6b,saved result (byte-identical copy),reports/stage5/association_rules_all_target_rules.csv
+Stage4_Resolution_By_Category.csv,6,6,750c046c94c3267193bd8adb8596b6b5c6e6fd30267e871a1270434217a2b11f,saved result (byte-identical copy),reports/stage4/resolution_by_category_name.csv
+Stage4_Resolution_By_Agency.csv,4,6,d9c986309179b5adc026b6d6e6dda18bba62c9043c330d7609cd703417697668,saved result (byte-identical copy),reports/stage4/resolution_by_department_code.csv
+Stage4_Resolution_By_Borough.csv,6,6,73f3d3f13ea11dad142d20f2aefc01521c0e7799baa0d560bbc5d86ace5852b7,saved result (byte-identical copy),reports/stage4/resolution_by_borough_name.csv
+Stage4_Statistical_Tests.csv,17,4,acfe560e43e099e4d01991c20b3b9089146dd2f08364876f4f1bb1879871282d,saved result (byte-identical copy),reports/stage4/statistical_tests.csv
+Feature_Importance.csv,13,2,bf38eba10082a020d9cb8c0131eb47d7e90e884fe2d078daa05b4b0cb0e99da6,saved result (header named),reports/stage5/classification_permutation_importance.csv (empty first header named 'feature')
+Stage7_Insights.csv,17,7,31082595e109ceddc6c1bc4246dbebe9f6706b8b46fbc15dac5208b12aa1ef4a,Stage 7 table,docs/stage7_insights.json (Stage 7)
+Stage7_Evidence.csv,40,3,a1ddba419bb5e51bc5d246ed0171fecc92c89bc841a8a300515d6ee13c59e4e7,Stage 7 table,docs/stage7_insights.json (Stage 7)
+Stage7_Recommendations.csv,8,6,5cfbbf7ca8a20ff4b0af7f6792f42f8340f981204e793dc6d72eba308f67e734,Stage 7 table,docs/stage7_insights.json (Stage 7)

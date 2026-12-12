@@ -1,0 +1,23 @@
+antecedent,consequent,support,confidence,lift,n_requests
+Borough=Queens & Department_Code=DEP,Recurring=Recurring,0.0316,0.3836,1.6648,1111
+Borough=Brooklyn & Department_Code=DEP,Recurring=Recurring,0.0294,0.3799,1.6485,1034
+Department_Code=DEP & Hour=Evening_18_23,Recurring=Recurring,0.0156,0.3745,1.6251,549
+DayType=Weekend & Department_Code=DEP,Recurring=Recurring,0.0152,0.3658,1.5872,534
+Department_Code=DEP & Hour=Morning_06_11,Recurring=Recurring,0.0318,0.3584,1.5554,1119
+Department_Code=DEP,Recurring=Recurring,0.0826,0.3563,1.5462,2906
+DayType=Weekday & Department_Code=DEP,Recurring=Recurring,0.0675,0.3542,1.5373,2372
+Department_Code=DEP & Hour=Afternoon_12_17,Recurring=Recurring,0.0326,0.3495,1.5167,1146
+DayType=Weekday & Department_Code=DPR,Status=Delayed>7d,0.0124,0.8685,6.0025,436
+Department_Code=DPR,Status=Delayed>7d,0.0137,0.8607,5.9485,482
+Department_Code=DPR & Recurring=NotRecurring,Status=Delayed>7d,0.013,0.8593,5.9387,458
+Borough=Queens & Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0131,0.5419,3.7452,459
+Borough=Brooklyn & Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0157,0.5324,3.6793,551
+Cat=Sidewalk / Curb Condition & Recurring=NotRecurring,Status=Delayed>7d,0.0367,0.5212,3.6022,1290
+Cat=Sidewalk / Curb Condition & Hour=Afternoon_12_17,Status=Delayed>7d,0.0206,0.5127,3.5436,725
+Cat=Sidewalk / Curb Condition,Status=Delayed>7d,0.0392,0.5079,3.5104,1377
+Cat=Sidewalk / Curb Condition & DayType=Weekday,Status=Delayed>7d,0.0343,0.5035,3.4801,1206
+Cat=Sidewalk / Curb Condition & Hour=Morning_06_11,Status=Delayed>7d,0.0125,0.4856,3.3562,439
+Cat=Sidewalk / Curb Condition & Department_Code=DOT,Status=Delayed>7d,0.0255,0.4161,2.8756,895
+Cat=Street Light Condition & Recurring=NotRecurring,Status=Delayed>7d,0.0242,0.3998,2.7632,852
+Cat=Street Light Condition,Status=Delayed>7d,0.0285,0.3873,2.6768,1002
+Cat=Street Light Condition & DayType=Weekday,Status=Delayed>7d,0.024,0.3848,2.6594,845

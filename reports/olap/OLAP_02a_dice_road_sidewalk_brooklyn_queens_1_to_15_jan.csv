@@ -1,0 +1,5 @@
+Category_Name,Borough_Name,requests,closed,resolution_pct,avg_days
+Sidewalk / Curb Condition,Brooklyn,534,525,98.31,21.83
+Sidewalk / Curb Condition,Queens,440,438,99.55,21.75
+Street / Road Condition,Brooklyn,830,797,96.02,3.0
+Street / Road Condition,Queens,1127,1123,99.65,2.54

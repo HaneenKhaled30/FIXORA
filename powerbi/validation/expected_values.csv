@@ -1,0 +1,120 @@
+scenario,measure,member,expected
+All days,K1 Total Reported Issues,,35164.0
+All days,K2 Open Issues,,797.0
+All days,K3 Resolved Issues,,34366.0
+All days,K4 Resolution Rate %,,97.73
+All days,K5 Avg Resolution Days,,7.86
+All days,Median Resolution Days,,1.12
+All days,K6 Resolved With Duration,,34366.0
+All days,K8 Issues With Known Location,,33130.0
+All days,K8 Recurring Issues,,8103.0
+All days,K8 Recurring Rate %,,24.46
+All days,Resolved Within 7 Days,,29278.0
+All days,K9 Resolved Within 7 Days %,,85.19
+All days,Delayed Over 7 Days,,5088.0
+All days,Delayed % Among Closed Requests,,14.81
+All days,Delayed % Among All Requests,,14.47
+All days,Not Closed Issues,,798.0
+All days,Unspecified Status Issues,,1.0
+Days 1-15,K1 Total Reported Issues,,17138.0
+Days 1-15,K2 Open Issues,,393.0
+Days 1-15,K3 Resolved Issues,,16744.0
+Days 1-15,K4 Resolution Rate %,,97.7
+Days 1-15,K5 Avg Resolution Days,,8.5
+Days 1-15,Median Resolution Days,,1.17
+Days 1-15,K6 Resolved With Duration,,16744.0
+Days 1-15,K8 Issues With Known Location,,16101.0
+Days 1-15,K8 Recurring Issues,,2712.0
+Days 1-15,K8 Recurring Rate %,,16.84
+Days 1-15,Resolved Within 7 Days,,14111.0
+Days 1-15,K9 Resolved Within 7 Days %,,84.27
+Days 1-15,Delayed Over 7 Days,,2633.0
+Days 1-15,Delayed % Among Closed Requests,,15.73
+Days 1-15,Delayed % Among All Requests,,15.36
+Days 1-15,Not Closed Issues,,394.0
+Days 1-15,Unspecified Status Issues,,1.0
+Days 16-31,K1 Total Reported Issues,,18026.0
+Days 16-31,K2 Open Issues,,404.0
+Days 16-31,K3 Resolved Issues,,17622.0
+Days 16-31,K4 Resolution Rate %,,97.76
+Days 16-31,K5 Avg Resolution Days,,7.26
+Days 16-31,Median Resolution Days,,1.08
+Days 16-31,K6 Resolved With Duration,,17622.0
+Days 16-31,K8 Issues With Known Location,,17029.0
+Days 16-31,K8 Recurring Issues,,5391.0
+Days 16-31,K8 Recurring Rate %,,31.66
+Days 16-31,Resolved Within 7 Days,,15167.0
+Days 16-31,K9 Resolved Within 7 Days %,,86.07
+Days 16-31,Delayed Over 7 Days,,2455.0
+Days 16-31,Delayed % Among Closed Requests,,13.93
+Days 16-31,Delayed % Among All Requests,,13.62
+Days 16-31,Not Closed Issues,,404.0
+Days 16-31,Unspecified Status Issues,,0.0
+Days 10-20,K1 Total Reported Issues,,12245.0
+Days 10-20,K2 Open Issues,,251.0
+Days 10-20,K3 Resolved Issues,,11994.0
+Days 10-20,K4 Resolution Rate %,,97.95
+Days 10-20,K5 Avg Resolution Days,,7.74
+Days 10-20,Median Resolution Days,,1.24
+Days 10-20,K6 Resolved With Duration,,11994.0
+Days 10-20,K8 Issues With Known Location,,11640.0
+Days 10-20,K8 Recurring Issues,,2801.0
+Days 10-20,K8 Recurring Rate %,,24.06
+Days 10-20,Resolved Within 7 Days,,10191.0
+Days 10-20,K9 Resolved Within 7 Days %,,84.97
+Days 10-20,Delayed Over 7 Days,,1803.0
+Days 10-20,Delayed % Among Closed Requests,,15.03
+Days 10-20,Delayed % Among All Requests,,14.72
+Days 10-20,Not Closed Issues,,251.0
+Days 10-20,Unspecified Status Issues,,0.0
+All days,K5 Avg Resolution Days by category (K6),Sidewalk / Curb Condition,22.23
+All days,K1 Total Reported Issues by category,Sidewalk / Curb Condition,2711.0
+All days,K5 Avg Resolution Days by category (K6),Street / Road Condition,2.7
+All days,K1 Total Reported Issues by category,Street / Road Condition,5752.0
+All days,K5 Avg Resolution Days by category (K6),Street Light Condition,36.12
+All days,K1 Total Reported Issues by category,Street Light Condition,2587.0
+All days,K5 Avg Resolution Days by category (K6),Traffic Signals & Street Signs,7.37
+All days,K1 Total Reported Issues by category,Traffic Signals & Street Signs,5383.0
+All days,K5 Avg Resolution Days by category (K6),Waste & Sanitation Condition,2.81
+All days,K1 Total Reported Issues by category,Waste & Sanitation Condition,10575.0
+All days,K5 Avg Resolution Days by category (K6),"Water, Sewer & Drainage",5.46
+All days,K1 Total Reported Issues by category,"Water, Sewer & Drainage",8156.0
+All days,K1 Total Reported Issues by borough (K7),Bronx,4665.0
+All days,K7 Share of Issues % by borough,Bronx,13.27
+All days,K1 Total Reported Issues by borough (K7),Brooklyn,11723.0
+All days,K7 Share of Issues % by borough,Brooklyn,33.34
+All days,K1 Total Reported Issues by borough (K7),Manhattan,5038.0
+All days,K7 Share of Issues % by borough,Manhattan,14.33
+All days,K1 Total Reported Issues by borough (K7),Queens,10555.0
+All days,K7 Share of Issues % by borough,Queens,30.02
+All days,K1 Total Reported Issues by borough (K7),Staten Island,3140.0
+All days,K7 Share of Issues % by borough,Staten Island,8.93
+All days,K1 Total Reported Issues by borough (K7),Unspecified,43.0
+All days,K7 Share of Issues % by borough,Unspecified,0.12
+All days,K1 Total Reported Issues by agency (K10),DEP,8156.0
+All days,K3 Resolved Issues by agency (K10),DEP,7881.0
+All days,K4 Resolution Rate % by agency (K10),DEP,96.63
+All days,K5 Avg Resolution Days by agency (K10),DEP,5.46
+All days,K9 Resolved Within 7 Days % by agency (K10),DEP,86.42
+All days,K1 Total Reported Issues by agency (K10),DOT,15830.0
+All days,K3 Resolved Issues by agency (K10),DOT,15445.0
+All days,K4 Resolution Rate % by agency (K10),DOT,97.57
+All days,K5 Avg Resolution Days by agency (K10),DOT,10.85
+All days,K9 Resolved Within 7 Days % by agency (K10),DOT,82.45
+All days,K1 Total Reported Issues by agency (K10),DPR,560.0
+All days,K3 Resolved Issues by agency (K10),DPR,507.0
+All days,K4 Resolution Rate % by agency (K10),DPR,90.54
+All days,K5 Avg Resolution Days by agency (K10),DPR,58.67
+All days,K9 Resolved Within 7 Days % by agency (K10),DPR,4.93
+All days,K1 Total Reported Issues by agency (K10),DSNY,10618.0
+All days,K3 Resolved Issues by agency (K10),DSNY,10533.0
+All days,K4 Resolution Rate % by agency (K10),DSNY,99.2
+All days,K5 Avg Resolution Days by agency (K10),DSNY,2.83
+All days,K9 Resolved Within 7 Days % by agency (K10),DSNY,92.17
+All days,Located Requests,,33130.0
+All days,Missing Coordinates %,,5.8
+All days,Hotspot Count,,68.0
+All days,Hotspot Requests,,3060.0
+Category = Street Light Condition,Hotspot Count,,3.0
+Borough = Brooklyn,Hotspot Count,,23.0
+"Category = Street Light Condition, Borough = Brooklyn",Hotspot Count,,0.0

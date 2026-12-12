@@ -1,0 +1,109 @@
+// =====================================================================================================================
+// FIXORA - DAX measures for Power BI Desktop (Stage 6).  K1-K10 follow database/kpi_validation_queries.sql exactly.
+// Create a table "_Measures" (Enter data, one empty column) and add every measure below to it, or add them to Fact_Urban_Issues.
+// NOT tested in Power BI Desktop (not available when this kit was prepared): compare the cards with
+// powerbi/validation/expected_values.csv after building (see VALIDATION.md).
+// Tables: Fact_Urban_Issues, Dim_Date, Dim_Location, Dim_Issue_Category, Dim_Status, Dim_Department,
+//         Category_Short_Names, Borough_List, Hotspots_DBSCAN (see DATA_MODEL.md).
+// =====================================================================================================================
+
+// ---------- K1-K5 -------------------------------------------------------------------------------------------------
+K1 Total Reported Issues = SUM ( Fact_Urban_Issues[Issue_Count] )
+
+K2 Open Issues =
+CALCULATE ( [K1 Total Reported Issues], Dim_Status[Is_Open] = 1 )
+
+K3 Resolved Issues =
+CALCULATE ( [K1 Total Reported Issues], Dim_Status[Is_Resolved] = 1 )
+
+K4 Resolution Rate % =
+DIVIDE ( [K3 Resolved Issues], [K1 Total Reported Issues] ) * 100
+
+// Average resolution time in days: closed requests with a duration (AVERAGE ignores blanks).
+K5 Avg Resolution Days =
+DIVIDE (
+    CALCULATE ( AVERAGE ( Fact_Urban_Issues[Resolution_Duration_Hours] ), Dim_Status[Is_Resolved] = 1 ),
+    24
+)
+
+// Shown next to K5 (decision D8): half of the closed requests take less than this.
+Median Resolution Days =
+DIVIDE (
+    CALCULATE ( MEDIAN ( Fact_Urban_Issues[Resolution_Duration_Hours] ), Dim_Status[Is_Resolved] = 1 ),
+    24
+)
+
+// ---------- K6 (use K5 by Dim_Issue_Category[Category_Name]) and K7 -------------------------------------------------
+K6 Resolved With Duration =
+CALCULATE (
+    COUNTROWS ( Fact_Urban_Issues ),
+    Dim_Status[Is_Resolved] = 1,
+    NOT ISBLANK ( Fact_Urban_Issues[Resolution_Duration_Hours] )
+)
+
+// K7: use by Dim_Location[Borough_Name]; the denominator keeps every other filter (days, category ...).
+K7 Share of Issues % =
+DIVIDE ( [K1 Total Reported Issues], CALCULATE ( [K1 Total Reported Issues], ALL ( Dim_Location ) ) ) * 100
+
+// ---------- K8 Recurring issue rate ---------------------------------------------------------------------------------
+// Is_Recurring is blank when the request has no coordinates, so COUNT only counts requests with a known location.
+K8 Issues With Known Location = COUNT ( Fact_Urban_Issues[Is_Recurring] )
+K8 Recurring Issues = SUM ( Fact_Urban_Issues[Is_Recurring] )
+K8 Recurring Rate % = DIVIDE ( [K8 Recurring Issues], [K8 Issues With Known Location] ) * 100
+
+// ---------- K9 Resolved within 7 days (168 hours; a team-defined threshold, not an official target) ------------------
+Resolved Within 7 Days =
+CALCULATE (
+    COUNTROWS ( Fact_Urban_Issues ),
+    Dim_Status[Is_Resolved] = 1,
+    FILTER (
+        ALL ( Fact_Urban_Issues[Resolution_Duration_Hours] ),
+        NOT ISBLANK ( Fact_Urban_Issues[Resolution_Duration_Hours] ) && Fact_Urban_Issues[Resolution_Duration_Hours] <= 168
+    )
+)
+
+K9 Resolved Within 7 Days % =
+DIVIDE ( [Resolved Within 7 Days], [K6 Resolved With Duration] ) * 100
+
+// ---------- K10 Agency performance: use these measures by Dim_Department[Department_Code] ---------------------------
+// K10 columns = [K1 Total Reported Issues], [K3 Resolved Issues], [K4 Resolution Rate %], [K5 Avg Resolution Days],
+// [K9 Resolved Within 7 Days %]
+
+// ---------- Delay shares kept side by side (decision D20) -------------------------------------------------------------
+Delayed Over 7 Days =
+CALCULATE (
+    COUNTROWS ( Fact_Urban_Issues ),
+    Dim_Status[Is_Resolved] = 1,
+    FILTER (
+        ALL ( Fact_Urban_Issues[Resolution_Duration_Hours] ),
+        NOT ISBLANK ( Fact_Urban_Issues[Resolution_Duration_Hours] ) && Fact_Urban_Issues[Resolution_Duration_Hours] > 168
+    )
+)
+
+Delayed % Among Closed Requests = DIVIDE ( [Delayed Over 7 Days], [K6 Resolved With Duration] ) * 100
+Delayed % Among All Requests = DIVIDE ( [Delayed Over 7 Days], [K1 Total Reported Issues] ) * 100
+
+// "Not closed" = all requests minus closed ones; it includes requests whose status is Unspecified (decision D20).
+Not Closed Issues = [K1 Total Reported Issues] - [K3 Resolved Issues]
+Unspecified Status Issues =
+CALCULATE ( [K1 Total Reported Issues], Dim_Status[Status_Name] = "Unspecified" )
+
+// ---------- Cards text (decisions D8, D20) -----------------------------------------------------------------------------
+Median Label = "Median: " & FORMAT ( [Median Resolution Days], "0.0" ) & " days"
+Not Closed Label =
+"Not closed: " & FORMAT ( [Not Closed Issues], "#,0" )
+    & IF ( [Unspecified Status Issues] > 0, " (includes " & [Unspecified Status Issues] & " Unspecified)", "" )
+
+// ---------- Maps page: hotspots (saved DBSCAN result, never re-computed) -------------------------------------------------
+Hotspot Requests = SUM ( Hotspots_DBSCAN[requests] )
+Hotspot Count = COUNTROWS ( Hotspots_DBSCAN )
+Hotspot Recurrence % = AVERAGE ( Hotspots_DBSCAN[pct_recurring] )   // use per hotspot (one row = one hotspot)
+Located Requests = CALCULATE ( COUNTROWS ( Fact_Urban_Issues ), NOT ISBLANK ( Fact_Urban_Issues[Report_Latitude] ) )
+Missing Coordinates % = DIVIDE ( [K1 Total Reported Issues] - [Located Requests], [K1 Total Reported Issues] ) * 100
+
+// ---------- Calculated columns (add them in Data view) ---------------------------------------------------------------------
+// Fact_Urban_Issues:
+//   Hour Band = SWITCH ( TRUE (), Fact_Urban_Issues[Report_Hour] < 6, "Night_00_05", Fact_Urban_Issues[Report_Hour] < 12, "Morning_06_11",
+//                         Fact_Urban_Issues[Report_Hour] < 18, "Afternoon_12_17", "Evening_18_23" )
+// Dim_Date:
+//   Day Type = IF ( Dim_Date[Is_Weekend] = 1, "Weekend", "Weekday" )

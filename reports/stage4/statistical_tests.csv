@@ -1,0 +1,18 @@
+Test,Statistic,p_value,Effect size
+Kruskal-Wallis: log duration ~ Category_Name,"H = 8,378",< 1e-300,epsilon^2 = 0.244
+Kruskal-Wallis: log duration ~ Complaint_Type,"H = 12,149",< 1e-300,epsilon^2 = 0.354
+Kruskal-Wallis: log duration ~ Department_Code,"H = 4,327",< 1e-300,epsilon^2 = 0.126
+Kruskal-Wallis: log duration ~ Borough_Name,H = 61,2.01e-12,epsilon^2 = 0.002
+Kruskal-Wallis: log duration ~ Hour_Band,H = 184,1.15e-39,epsilon^2 = 0.005
+Kruskal-Wallis: log duration ~ Day_Name,H = 163,1.18e-32,epsilon^2 = 0.005
+"Mann-Whitney: log duration, weekend vs weekday creation","U = 94,507,602",1.36e-15,rank-biserial r = -0.064
+Spearman: log duration vs hour of creation,rho = -0.007,2.26e-01,
+Spearman: log duration vs day of month,rho = -0.046,3.18e-17,
+Chi-square: delayed (>7 d) vs Category_Name,"chi2 = 5,389 (df 5)",< 1e-300,Cramer's V = 0.396
+Chi-square: delayed (>7 d) vs Department_Code,"chi2 = 3,097 (df 3)",< 1e-300,Cramer's V = 0.300
+Chi-square: delayed (>7 d) vs Borough_Name,chi2 = 106 (df 4),4.28e-22,Cramer's V = 0.056
+Chi-square: delayed (>7 d) vs Hour_Band,chi2 = 27 (df 3),4.88e-06,Cramer's V = 0.028
+Chi-square: delayed (>7 d) vs Day_Name,chi2 = 38 (df 6),1.20e-06,Cramer's V = 0.033
+Chi-square: delayed (>7 d) vs Is_Weekend,chi2 = 5 (df 1),2.04e-02,Cramer's V = 0.013
+Chi-square: delayed (>7 d) vs recurring,chi2 = 656.6 (df 1),8.15e-145,Cramer's V = 0.142
+Chi-square: category vs borough (mix differs by borough?),"chi2 = 1,228 (df 25)",2.08e-243,Cramer's V = 0.084

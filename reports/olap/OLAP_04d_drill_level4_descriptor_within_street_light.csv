@@ -1,0 +1,11 @@
+Complaint_Type,Descriptor,requests,avg_days
+Street Light Condition,Street Light Out,1907,33.47
+Street Light Condition,Multiple Street Lights Out,73,57.95
+Street Light Condition,Lamppost Knocked Down,64,96.95
+Street Light Condition,Street Light Dayburning,59,12.5
+Street Light Condition,Street Light Cycling,55,24.91
+Street Light Condition,Fixture/Luminaire Hanging,52,4.79
+Street Light Condition,Street Light Lamp Dim,46,15.03
+Street Light Condition,Traffic Signal Light,45,26.4
+Street Light Condition,Lamppost Damaged,39,102.29
+Street Light Condition,Lamppost Wire Exposed,38,42.89

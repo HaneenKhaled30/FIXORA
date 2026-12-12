@@ -1,0 +1,274 @@
+Category_Key,Category_Code,Category_Name,Category_Group,Complaint_Type,Descriptor
+1,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Catch Basin Clogged/Flooding (Use Comments) (SC)
+2,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Catch Basin Grating Missing (SA4)
+3,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Catch Basin Search (SC2)
+4,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Catch Basin Sunken/Damaged/Raised (SC1)
+5,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Culvert Blocked/Needs Cleaning (SE)
+6,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Defective/Missing Curb Piece (SC4)
+7,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Manhole Cover Missing (Emergency) (SA3)
+8,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Manhole Overflow (Use Comments) (SA1)
+9,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,RAIN GARDEN DEBRIS (GIRGD)
+10,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,RAIN GARDEN PLANTING (GIRGP)
+11,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,RAIN GARDEN STRUCTURE (GIRGS)
+12,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Sewer Backup (Use Comments) (SA)
+13,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Sewer Odor (SA2)
+14,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer,Street Flooding (SJ)
+15,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Backup
+16,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Catch Basin Clogged
+17,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Catch Basin Grate Missing
+18,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Catch Basin Sunken
+19,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Curb Piece
+20,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Flooding on Street
+21,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Manhole Cover Missing
+22,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Manhole Overflow
+23,DRAN,"Water, Sewer & Drainage",Water & Drainage,Sewer Maintenance,Odor
+24,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Fire Hydrant Defective
+25,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Fire Hydrant Leaking
+26,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Fire Hydrant Running
+27,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Fire Hydrant Running Full
+28,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Fire Hydrant Valve Box
+29,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Leak
+30,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Low Pressure
+31,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,No Water
+32,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Water Main Break
+33,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water Maintenance,Water in Basement
+34,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Dirty Water (WE)
+35,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Excessive Water In Basement (WEFB)
+36,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,High Water Pressure (WHP)
+37,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hyd Valve Box Cover Missing (WV2)
+38,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hydrant Defective (WC2)
+39,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hydrant Knocked Over/Missing (WC)
+40,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hydrant Leaking (WC1)
+41,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hydrant Running (WC3)
+42,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Hydrant Running Full (WA4)
+43,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,LOW WATER PRESSURE - WLWP
+44,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Leak (Use Comments) (WA2)
+45,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,No Water (WNW)
+46,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,Possible Water Main Break (Use Comments) (WA1)
+47,DRAN,"Water, Sewer & Drainage",Water & Drainage,Water System,installation of hydrant side post (WHFP)
+48,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Broken Glass
+49,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Debris from Car Accident
+50,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Dirt or Gravel
+51,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Dog Waste
+52,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Syringes
+53,GARB,Waste & Sanitation Condition,Sanitation,Dirty Condition,Trash
+54,GARB,Waste & Sanitation Condition,Sanitation,Dumpster Complaint,Blocking Sidewalk or Street
+55,GARB,Waste & Sanitation Condition,Sanitation,Dumpster Complaint,Overflowing dumpster
+56,GARB,Waste & Sanitation Condition,Sanitation,Dumpster Complaint,Small uncovered dumpster
+57,GARB,Waste & Sanitation Condition,Sanitation,Illegal Dumping,Chronic Dumping
+58,GARB,Waste & Sanitation Condition,Sanitation,Illegal Dumping,Removal Request
+59,GARB,Waste & Sanitation Condition,Sanitation,Litter Basket Complaint,Misuse
+60,GARB,Waste & Sanitation Condition,Sanitation,Litter Basket Complaint,Overflowing
+61,GARB,Waste & Sanitation Condition,Sanitation,Litter Basket Request,New Basket
+62,GARB,Waste & Sanitation Condition,Sanitation,Litter Basket Request,Replacement Basket
+63,GARB,Waste & Sanitation Condition,Sanitation,Lot Condition,Appliances
+64,GARB,Waste & Sanitation Condition,Sanitation,Lot Condition,Construction Debris
+65,GARB,Waste & Sanitation Condition,Sanitation,Lot Condition,Trash
+66,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Bulky Recycling
+67,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Bulky Trash
+68,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Compost
+69,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Recycling - Metal/Glass/Rigid Plastic
+70,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Recycling - Paper
+71,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Recycling - Paper/Metal/Glass/Rigid Plastic
+72,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Trash
+73,GARB,Waste & Sanitation Condition,Sanitation,Missed Collection,Trash and Bulky Trash
+74,GARB,Waste & Sanitation Condition,Sanitation,Recycling Basket Complaint,Misuse
+75,GARB,Waste & Sanitation Condition,Sanitation,Recycling Basket Complaint,Overflowing
+76,GARB,Waste & Sanitation Condition,Sanitation,Street Sweeping Complaint,Inadequate Sweeping
+77,GARB,Waste & Sanitation Condition,Sanitation,Street Sweeping Complaint,Street Not Swept
+78,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Bracket Arm Bent
+79,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Bracket Arm Missing
+80,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Control Panel Damaged
+81,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Fixture/Luminaire Damaged
+82,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Fixture/Luminaire Door Open
+83,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Fixture/Luminaire Hanging
+84,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Fixture/Luminaire Missing
+85,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Fixture/Luminaire Out Of Position
+86,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Flood Light Lamp Cycling
+87,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Flood Light Lamp Dayburning
+88,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Flood Light Lamp Out
+89,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Foreign Attachment On Lamppost
+90,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Glassware Hanging
+91,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,In-Line Fuse Missing
+92,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Base Door/Cover Damaged
+93,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Base Door/Cover Missing
+94,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Base Door/Cover Open
+95,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Damaged
+96,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Knocked Down
+97,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Leaning
+98,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Missing
+99,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Lamppost Wire Exposed
+100,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Multiple St Lts Dayburning
+101,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Multiple Street Lights Out
+102,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,New Con Ed Service Request
+103,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Street Light Cycling
+104,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Street Light Dayburning
+105,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Street Light Lamp Dim
+106,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Street Light Lamp Missing
+107,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Street Light Out
+108,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Time Clock Maladjusted
+109,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Traffic Signal Light
+110,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Wood Pole Knocked Down
+111,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Wood Pole Leaning
+112,LGHT,Street Light Condition,Lighting & Signals,Street Light Condition,Wood Pole Missing
+113,ROAD,Street / Road Condition,Roads & Pavement,Bridge Condition,"Dirt, Debris, Litter Complaint"
+114,ROAD,Street / Road Condition,Roads & Pavement,Bridge Condition,Pothole
+115,ROAD,Street / Road Condition,Roads & Pavement,Bridge Condition,Rough Pavement
+116,ROAD,Street / Road Condition,Roads & Pavement,Bridge Condition,Snow on Overpass
+117,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Cave-in
+118,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Crash Cushion Defect
+119,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Dead Animal
+120,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Graffiti - Highway
+121,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Guard Rail - Highway
+122,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Highway Fence
+123,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Litter
+124,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Loose Plate
+125,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Painted Line/Marking
+126,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Pothole - Highway
+127,ROAD,Street / Road Condition,Roads & Pavement,Highway Condition,Unsafe Worksite
+128,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Blocked - Construction
+129,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Cave-in
+130,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Crash Cushion Defect
+131,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Defective Hardware
+132,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Depression Maintenance
+133,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Dumpster - Construction Waste
+134,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Failed Street Repair
+135,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Guard Rail - Street
+136,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Line/Marking - After Repaving
+137,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Line/Marking - Faded
+138,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Plate Condition - Anti-Skid
+139,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Plate Condition - Noisy
+140,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Plate Condition - Open
+141,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Plate Condition - Shifted
+142,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Pothole
+143,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,"Rough, Pitted or Cracked Roads"
+144,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Unsafe Worksite
+145,ROAD,Street / Road Condition,Roads & Pavement,Street Condition,Wear & Tear
+146,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Curb Condition,Broken Curb
+147,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Curb Condition,Curb Defect-Metal Protruding
+148,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Curb Condition,Curb Violation
+149,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Curb Condition,Defacement
+150,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Root/Sewer/Sidewalk Condition,Affecting Sewer or Foundation
+151,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Root/Sewer/Sidewalk Condition,Trees and Sidewalks Program
+152,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Blocked - ATM
+153,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Blocked - Construction
+154,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Broken Sidewalk
+155,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Canopy Complaint
+156,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Cellar Door Defective
+157,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Cellar Door New
+158,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Cellar Door Open/Unprotected
+159,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Defacement
+160,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Defective Hardware
+161,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Dumpster - Construction Waste
+162,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Metal Protruding - Sign Stump
+163,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Newspaper Box Complaint
+164,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Pedestrian Ramp Defective
+165,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Sidewalk Collapsed
+166,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Sidewalk Grating - Defective
+167,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Sidewalk Grating - Missing
+168,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Sidewalk Staircase
+169,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Sidewalk Violation
+170,SIDE,Sidewalk / Curb Condition,Roads & Pavement,Sidewalk Condition,Unsafe Worksite
+171,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Damaged,Electronic Sign - Overhead
+172,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Damaged,Electronic Sign - Portable
+173,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Damaged,Exit/Route
+174,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Damaged,Other/Unknown
+175,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Dangling,Exit/Route
+176,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Dangling,Other/Unknown
+177,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Dangling,Speed Limit
+178,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Missing,Exit/Route
+179,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Highway Sign - Missing,Other/Unknown
+180,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Bus Stop
+181,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Construction
+182,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Detour
+183,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Do Not Enter
+184,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,"No Parking, Standing, Stopping"
+185,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,One Way
+186,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Other/Unknown
+187,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,School Crossing
+188,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Speed Limit
+189,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,St Name - Attached to Pole
+190,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,St Name - Over Intersection
+191,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Stop
+192,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Damaged,Street Cleaning - ASP
+193,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Bus Stop
+194,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Construction
+195,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Do Not Enter
+196,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Honorary
+197,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,"No Parking, Standing, Stopping"
+198,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,One Way
+199,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Other/Unknown
+200,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,School Crossing
+201,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Speed Limit
+202,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,St Name - Attached to Pole
+203,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,St Name - Over Intersection
+204,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Stop
+205,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Street Cleaning - ASP
+206,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Dangling,Yield
+207,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Bus Stop
+208,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Construction
+209,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Do Not Enter
+210,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,"No Parking, Standing, Stopping"
+211,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,One Way
+212,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Other/Unknown
+213,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Speed Limit
+214,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,St Name - Attached to Pole
+215,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,St Name - Over Intersection
+216,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Stop
+217,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Street Cleaning - ASP
+218,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Street Sign - Missing,Yield
+219,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,APS
+220,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,BBS Failure
+221,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Base Door
+222,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Bike Signal
+223,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Blank Out Matrix Sgn
+224,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Box Cover
+225,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Cable
+226,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Conduit
+227,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Controller
+228,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Controller Cabinet
+229,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Dead End Signal
+230,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Detector Sensor
+231,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Door Lock
+232,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Enclosure Cap
+233,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Flashing Hazard
+234,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Foundation
+235,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,In Post Base
+236,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Junction Box
+237,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,LED Lense
+238,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,LED Pedestrian Unit
+239,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Mast Arm
+240,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,On Messenger
+241,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,On Structure
+242,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ped Flasher
+243,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ped Lamp
+244,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ped Lens
+245,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ped Multiple Lamps
+246,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ped Visor
+247,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Pedestrian Sign
+248,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Pedestrian Signal
+249,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Post
+250,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Push Button
+251,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Reflector/Louvre
+252,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Sidewalk Pull Box Co
+253,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Sign
+254,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Speed Board Sign
+255,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Street Light Feed
+256,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Support Bracket
+257,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Telco Connection Blk
+258,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Temporary
+259,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Time Switch
+260,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Traffic Camera
+261,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Underground
+262,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Sgnl Mult Lamps
+263,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Signal Head
+264,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Signal Lamp
+265,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Signal Lens
+266,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Signal Sec Door
+267,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Veh Signal Visor
+268,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Vehicle Signal
+269,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Ver Mesage Sign RTPI
+270,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Warning Buzzer
+271,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Warning Signal
+272,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Warning Signal Lamp
+273,SIGN,Traffic Signals & Street Signs,Lighting & Signals,Traffic Signal Condition,Wireless

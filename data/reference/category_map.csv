@@ -1,0 +1,28 @@
+Complaint_Type,Category_Code
+Street Condition,ROAD
+Highway Condition,ROAD
+Bridge Condition,ROAD
+Sidewalk Condition,SIDE
+Curb Condition,SIDE
+Root/Sewer/Sidewalk Condition,SIDE
+Street Light Condition,LGHT
+Traffic Signal Condition,SIGN
+Street Sign - Dangling,SIGN
+Street Sign - Damaged,SIGN
+Street Sign - Missing,SIGN
+Highway Sign - Damaged,SIGN
+Highway Sign - Dangling,SIGN
+Highway Sign - Missing,SIGN
+Dirty Condition,GARB
+Missed Collection,GARB
+Illegal Dumping,GARB
+Litter Basket Request,GARB
+Litter Basket Complaint,GARB
+Dumpster Complaint,GARB
+Lot Condition,GARB
+Street Sweeping Complaint,GARB
+Recycling Basket Complaint,GARB
+Water System,DRAN
+Sewer,DRAN
+Sewer Maintenance,DRAN
+Water Maintenance,DRAN

@@ -1,0 +1,7 @@
+Borough_Name,requests,closed,resolution_pct,avg_days
+Queens,788,691,87.69,31.19
+Brooklyn,658,633,96.2,31.83
+Bronx,535,444,82.99,39.14
+Manhattan,396,347,87.63,59.33
+Staten Island,198,196,98.99,18.7
+Unspecified,12,12,100.0,47.81

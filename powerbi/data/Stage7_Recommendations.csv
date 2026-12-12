@@ -1,0 +1,9 @@
+Recommendation_ID,Recommendation,Based_On,Evidence_Level,Size_Of_Evidence,Needed_Before_Acting
+R1,Review the closure process for Sidewalk / Curb and Street Light requests,"I-05, I-09",Verified,Together they hold 46.8% of all delayed requests,Process information from the agencies that handle these requests (why they wait after day 7)
+R2,"Report DPR's sidewalk program apart from DOT sidewalk and curb requests, and review both","I-06, I-07",Verified / Interpretation,DPR: 95.1% delayed; DOT sidewalk and curb: 41.6%,Whether DPR's requests follow a scheduled-work process
+R3,"Use the 68 saved hotspots as an inspection shortlist, starting with Brooklyn hotspot 9 and Bronx hotspot 1",I-14,Verified,"3,060 requests in 68 hotspots",A field check that the same physical problem returns
+R4,"Report the median and the share closed within 7 days beside the average, with both delay shares and their denominators",I-04,Verified,"Average 7.86 days, median 1.1 days",Nothing further
+R5,"Ask DEP and DOT what same-minute closures represent, and quote resolution time with and without them",I-10,Interpretation,"1,072 same-minute closures",Agency explanation
+R6,"Use the recurring share by category and borough as a review flag, and fix the look-back before using it as a trend","I-11, I-12",Verified / Interpretation,Water and sewer 36.1%; daily rate 3.0% to 41.1%,The month before the period
+R7,"Treat the model, the ZIP segments and the rules as screening aids, and validate the model on later months","I-15, I-16",Verified,Test ROC-AUC 0.8947; ZIP silhouette 0.132,More months of data
+R8,"Improve the data: more months, a documented export date, agency view on the 7-day threshold, capacity or cost data if available","I-13, I-17",Verified,797 open requests; export date unknown,Agency input and a new extract

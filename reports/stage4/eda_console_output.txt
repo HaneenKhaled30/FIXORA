@@ -1,0 +1,272 @@
+Rows: 35,164   Columns: 24   (warehouse matches the cleaned CSV on Report_ID)
+Period: 2025-01-01 00:02:00  to  2025-01-31 23:59:00
+                           missing   pct
+Resolved_Time                  798  2.27
+Latitude                      2034  5.78
+Longitude                     2034  5.78
+Resolution_Duration_Hours      798  2.27
+Is_Recurring                  2034  5.78
+
+Status counts:
+ Status_Name
+Closed         34366
+In Progress      331
+Assigned         208
+Pending          183
+Open              42
+Started           33
+Unspecified        1
+Name: count, dtype: int64
+
+Closed requests: 34,366   with duration: 34,366
+count    34366.00
+mean       188.68
+std        849.00
+min          0.00
+10%          0.63
+25%          5.88
+50%         26.77
+75%         94.22
+90%        239.26
+95%        674.83
+99%       3145.77
+max      16377.27
+Name: Resolution_Duration_Hours, dtype: float64
+
+Skewness of duration: 10.9   (strongly right-skewed -> use median / log scale)
+Closed in the same minute as created (duration = 0 h): 1,072 (3.1% of closed)
+Closed in under 1 hour: 4,224   Longer than 7 days: 5,088 (14.8%)
+Longer than 30 days: 1,665   Longer than 90 days: 588
+
+Same-minute closures by agency (share of that agency's closed):
+Department_Code
+DEP     9.4
+DOT     2.1
+DPR     0.0
+DSNY    0.0
+Name: z, dtype: float64
+
+Same-minute closures, top complaint types:
+Complaint_Type
+Water System                719
+Traffic Signal Condition    133
+Street Condition            126
+Street Light Condition       71
+Sewer                        23
+Name: count, dtype: int64
+Category_Name
+Waste & Sanitation Condition      30.1
+Water, Sewer & Drainage           23.2
+Street / Road Condition           16.4
+Traffic Signals & Street Signs    15.3
+Sidewalk / Curb Condition          7.7
+Street Light Condition             7.4
+Name: proportion, dtype: float64
+Complaint_Type
+Water System                6582
+Street Condition            5474
+Traffic Signal Condition    4383
+Dirty Condition             3994
+Missed Collection           2994
+Illegal Dumping             2599
+Street Light Condition      2587
+Sidewalk Condition          1575
+Sewer                       1376
+Curb Condition               576
+Name: count, dtype: int64
+Descriptor
+Trash                                             4615
+Pothole                                           3704
+Removal Request                                   2296
+Controller                                        1979
+Street Light Out                                  1907
+Leak (Use Comments) (WA2)                         1548
+Possible Water Main Break (Use Comments) (WA1)    1121
+Dirty Water (WE)                                  1036
+Hydrant Leaking (WC1)                              807
+Hydrant Running (WC3)                              708
+Name: count, dtype: int64
+Daily requests: min 625, mean 1134, max 1536
+Average per day by weekday:
+ Day_Name
+Monday       1160.0
+Tuesday      1292.0
+Wednesday    1151.0
+Thursday     1389.0
+Friday       1240.0
+Saturday      797.0
+Sunday        817.0
+dtype: float64
+Share of requests created 07:00-16:59: 72.5%
+Peak hour: 14:00 with 3,033 requests
+
+--- by Category_Name ---
+                                closed  mean_days  ...  p90_days  pct_delayed_7d
+Category_Name                                      ...                          
+Sidewalk / Curb Condition         2658      22.23  ...     57.19           51.81
+Street Light Condition            2323      36.12  ...     96.48           43.13
+Waste & Sanitation Condition     10490       2.81  ...      6.08            7.70
+Street / Road Condition           5666       2.70  ...      3.72            3.71
+Traffic Signals & Street Signs    5348       7.37  ...      8.00           11.61
+Water, Sewer & Drainage           7881       5.46  ...     11.03           13.58
+
+[6 rows x 5 columns]
+
+--- by Department_Code ---
+                 closed  mean_days  median_days  p90_days  pct_delayed_7d
+Department_Code                                                          
+DPR                 507      58.67        41.97     91.65           95.07
+DSNY              10533       2.83         1.58      6.10            7.83
+DOT               15445      10.85         1.16     11.04           17.55
+DEP                7881       5.46         0.12     11.03           13.58
+
+--- by Borough_Name ---
+               closed  mean_days  median_days  p90_days  pct_delayed_7d
+Borough_Name                                                           
+Bronx            4460       8.85         1.22     11.94           16.41
+Staten Island    3074       7.63         1.15      9.62           15.19
+Queens          10365       8.60         1.14     12.90           16.02
+Brooklyn        11491       7.26         1.13      9.87           14.92
+Manhattan        4934       6.87         0.91      7.02           10.15
+Unspecified        42      16.39         0.86     51.97           33.33
+Median days (Category x Borough):
+ Borough_Name                    Bronx  Brooklyn  ...  Queens  Staten Island
+Category_Name                                    ...                       
+Sidewalk / Curb Condition         5.8       7.8  ...     7.7           15.0
+Street / Road Condition           2.1       0.9  ...     1.2            1.1
+Street Light Condition            2.2       7.2  ...     3.8            9.8
+Traffic Signals & Street Signs    0.1       0.1  ...     0.6            0.2
+Waste & Sanitation Condition      1.9       1.8  ...     1.3            1.5
+Water, Sewer & Drainage           0.1       0.1  ...     0.1            0.4
+
+[6 rows x 5 columns]
+
+% delayed:
+ Borough_Name                    Bronx  Brooklyn  ...  Queens  Staten Island
+Category_Name                                    ...                       
+Sidewalk / Curb Condition        41.3      54.0  ...    54.3           66.7
+Street / Road Condition           2.9       4.4  ...     4.1            3.2
+Street Light Condition           34.5      52.1  ...    32.1           85.2
+Traffic Signals & Street Signs   14.4       8.8  ...    18.1            8.6
+Waste & Sanitation Condition     13.8       9.6  ...     2.6            5.4
+Water, Sewer & Drainage          15.2       8.9  ...    19.6           12.3
+
+[6 rows x 5 columns]
+% delayed by hour band:
+ Hour_Band
+00-05    14.0
+06-11    13.8
+12-17    16.0
+18-23    14.4
+Name: Delayed_7d, dtype: float64
+% delayed by weekday:
+ Day_Name
+Monday       17.3
+Tuesday      15.9
+Wednesday    14.5
+Thursday     14.2
+Friday       14.0
+Saturday     14.2
+Sunday       13.5
+Name: Delayed_7d, dtype: float64
+% still open by category:
+ Category_Name
+Street Light Condition            10.20
+Water, Sewer & Drainage            3.37
+Sidewalk / Curb Condition          1.92
+Street / Road Condition            1.50
+Waste & Sanitation Condition       0.80
+Traffic Signals & Street Signs     0.65
+Name: Is_Open_Flag, dtype: float64
+
+% still open by borough:
+ Borough_Name
+Bronx            4.39
+Staten Island    2.10
+Manhattan        2.06
+Brooklyn         1.98
+Queens           1.79
+Name: Is_Open_Flag, dtype: float64
+
+Recurring rate % by category:
+ Category_Name
+Water, Sewer & Drainage           36.1
+Traffic Signals & Street Signs    27.3
+Waste & Sanitation Condition      24.1
+Street / Road Condition           17.1
+Street Light Condition            12.5
+Sidewalk / Curb Condition          8.5
+Name: Is_Recurring, dtype: float64
+
+Recurring rate % by borough:
+ Borough_Name
+Manhattan        28.7
+Brooklyn         24.9
+Bronx            23.9
+Queens           23.8
+Staten Island    18.9
+Name: Is_Recurring, dtype: float64
+
+Overall recurring rate (known locations): 24.46%  (n = 33,130)
+Requests with coordinates: 33,130 (94.2%)   grid cells: 17,287
+Median requests per grid cell: 1   cells with 5+ requests: 1,054   max: 62
+Top 5 grid cells:
+ Grid_Cell_ID
+40.680_-73.965    62
+40.837_-73.947    44
+40.755_-73.951    39
+40.714_-73.909    38
+40.607_-73.914    38
+dtype: int64
+
+Top ZIP codes:
+ Borough_Name   Incident_Zip
+Brooklyn       11220           644
+               11207           563
+Staten Island  10314           528
+Brooklyn       11234           511
+Queens         11385           484
+Staten Island  10312           457
+Queens         11101           456
+Brooklyn       11215           446
+dtype: int64
+                                                     Test            Statistic   p_value              Effect size
+             Kruskal-Wallis: log duration ~ Category_Name            H = 8,378  < 1e-300        epsilon^2 = 0.244
+            Kruskal-Wallis: log duration ~ Complaint_Type           H = 12,149  < 1e-300        epsilon^2 = 0.354
+           Kruskal-Wallis: log duration ~ Department_Code            H = 4,327  < 1e-300        epsilon^2 = 0.126
+              Kruskal-Wallis: log duration ~ Borough_Name               H = 61  2.01e-12        epsilon^2 = 0.002
+                 Kruskal-Wallis: log duration ~ Hour_Band              H = 184  1.15e-39        epsilon^2 = 0.005
+                  Kruskal-Wallis: log duration ~ Day_Name              H = 163  1.18e-32        epsilon^2 = 0.005
+  Mann-Whitney: log duration, weekend vs weekday creation       U = 94,507,602  1.36e-15 rank-biserial r = -0.064
+               Spearman: log duration vs hour of creation         rho = -0.007  2.26e-01                         
+                   Spearman: log duration vs day of month         rho = -0.046  3.18e-17                         
+              Chi-square: delayed (>7 d) vs Category_Name  chi2 = 5,389 (df 5)  < 1e-300       Cramer's V = 0.396
+            Chi-square: delayed (>7 d) vs Department_Code  chi2 = 3,097 (df 3)  < 1e-300       Cramer's V = 0.300
+               Chi-square: delayed (>7 d) vs Borough_Name    chi2 = 106 (df 4)  4.28e-22       Cramer's V = 0.056
+                  Chi-square: delayed (>7 d) vs Hour_Band     chi2 = 27 (df 3)  4.88e-06       Cramer's V = 0.028
+                   Chi-square: delayed (>7 d) vs Day_Name     chi2 = 38 (df 6)  1.20e-06       Cramer's V = 0.033
+                 Chi-square: delayed (>7 d) vs Is_Weekend      chi2 = 5 (df 1)  2.04e-02       Cramer's V = 0.013
+                  Chi-square: delayed (>7 d) vs recurring  chi2 = 656.6 (df 1) 8.15e-145       Cramer's V = 0.142
+Chi-square: category vs borough (mix differs by borough?) chi2 = 1,228 (df 25) 2.08e-243       Cramer's V = 0.084
+Descriptor         0.540
+Complaint_Type     0.490
+Category_Name      0.396
+Department_Code    0.300
+Incident_Zip       0.139
+Borough_Name       0.059
+Day_Name           0.033
+Hour_Band          0.028
+dtype: float64
+
+Note: Complaint_Type, Descriptor and ZIP have many levels, which inflates Cramer's V (small groups); read the rank, not the value.
+Feature table: 35,164 rows x 26 columns -> data/mining/mining_features.csv
+Labelled for delay (Closed with duration): 34,366   delayed: 5,088 (14.8%)
+With coordinates: 33,130   recurrence known: 33,130
+Latitude              2034
+Longitude             2034
+Is_Recurring          2034
+Duration_Hours         798
+Log_Duration           798
+Delayed_7d             798
+Closed_Same_Minute     798
+dtype: int64

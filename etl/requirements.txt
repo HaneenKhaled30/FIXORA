@@ -1,0 +1,6 @@
+# Core (required)
+pandas>=2.0
+numpy>=1.24
+# Optional: only for the PostgreSQL backend (python etl/run_etl.py --db postgresql ...)
+psycopg2-binary>=2.9
+# Diagrams are rendered with Graphviz (system program "dot"), see README

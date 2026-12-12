@@ -1,0 +1,17 @@
+# FIXORA dashboard settings (Streamlit 1.67)
+[theme]
+base = "light"
+primaryColor = "#B8935A"
+backgroundColor = "#E7E6EB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0C2038"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = false
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"

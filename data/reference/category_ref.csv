@@ -1,0 +1,7 @@
+Category_Code,Category_Name,Category_Group
+ROAD,Street / Road Condition,Roads & Pavement
+SIDE,Sidewalk / Curb Condition,Roads & Pavement
+LGHT,Street Light Condition,Lighting & Signals
+SIGN,Traffic Signals & Street Signs,Lighting & Signals
+GARB,Waste & Sanitation Condition,Sanitation
+DRAN,"Water, Sewer & Drainage",Water & Drainage

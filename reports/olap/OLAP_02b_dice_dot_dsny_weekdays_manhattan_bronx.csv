@@ -1,0 +1,5 @@
+Department_Code,Borough_Name,requests,closed,resolution_pct,avg_days
+DOT,Bronx,1645,1570,95.44,14.1
+DOT,Manhattan,2169,2109,97.23,11.16
+DSNY,Bronx,1156,1149,99.39,3.57
+DSNY,Manhattan,1369,1364,99.63,2.31

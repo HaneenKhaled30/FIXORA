@@ -1,0 +1,69 @@
+Cluster,requests,lat,lon,borough,main_category,main_complaint,pct_recurring,median_days,main_category_share_pct
+9,281,40.65,-74.01,Brooklyn,"Water, Sewer & Drainage",Water System,44.48,0.05,63.7
+1,129,40.86,-73.9,Bronx,Waste & Sanitation Condition,Illegal Dumping,58.14,2.46,83.72
+30,94,40.68,-73.96,Brooklyn,"Water, Sewer & Drainage",Water System,68.09,0.01,76.6
+6,93,40.83,-73.93,Bronx,Waste & Sanitation Condition,Sidewalk Condition,51.61,1.1,34.41
+12,83,40.84,-73.95,Manhattan,Waste & Sanitation Condition,Dirty Condition,73.49,0.77,81.93
+19,81,40.77,-73.92,Queens,Traffic Signals & Street Signs,Traffic Signal Condition,56.79,0.14,67.9
+15,79,40.76,-73.93,Queens,"Water, Sewer & Drainage",Water System,45.57,1.12,35.44
+2,61,40.75,-74.0,Manhattan,Waste & Sanitation Condition,Dirty Condition,73.77,0.43,85.25
+21,61,40.64,-74.01,Brooklyn,"Water, Sewer & Drainage",Water System,42.62,0.66,40.98
+10,60,40.73,-73.82,Queens,"Water, Sewer & Drainage",Water System,65.0,0.03,85.0
+41,59,40.75,-73.81,Queens,"Water, Sewer & Drainage",Water System,88.14,0.02,93.22
+3,58,40.73,-74.0,Manhattan,Waste & Sanitation Condition,Dirty Condition,46.55,0.99,63.79
+63,56,40.55,-74.16,Staten Island,"Water, Sewer & Drainage",Water System,14.29,8.06,94.64
+4,54,40.61,-73.94,Brooklyn,"Water, Sewer & Drainage",Water System,61.11,0.02,74.07
+46,54,40.61,-73.91,Brooklyn,"Water, Sewer & Drainage",Water System,75.93,0.0,92.59
+17,52,40.7,-73.93,Brooklyn,Waste & Sanitation Condition,Street Condition,51.92,0.95,40.38
+0,51,40.76,-73.99,Manhattan,"Water, Sewer & Drainage",Water System,62.75,0.06,58.82
+47,51,40.78,-73.78,Queens,"Water, Sewer & Drainage",Water System,64.71,0.01,94.12
+14,50,40.71,-73.91,Queens,"Water, Sewer & Drainage",Water System,84.0,0.02,84.0
+18,46,40.64,-74.03,Brooklyn,Street / Road Condition,Street Condition,50.0,2.37,45.65
+11,45,40.7,-73.92,Brooklyn,Waste & Sanitation Condition,Dirty Condition,33.33,0.44,53.33
+26,45,40.69,-73.96,Brooklyn,"Water, Sewer & Drainage",Water System,48.89,0.46,75.56
+24,43,40.74,-73.98,Manhattan,Waste & Sanitation Condition,Traffic Signal Condition,39.53,2.18,30.23
+45,43,40.63,-73.9,Brooklyn,"Water, Sewer & Drainage",Water System,48.84,0.11,90.7
+35,43,40.68,-73.86,Queens,"Water, Sewer & Drainage",Water System,58.14,0.09,72.09
+49,40,40.71,-73.96,Brooklyn,"Water, Sewer & Drainage",Water System,45.0,1.46,40.0
+50,40,40.61,-74.01,Brooklyn,"Water, Sewer & Drainage",Water System,67.5,0.01,67.5
+7,39,40.63,-73.97,Brooklyn,Waste & Sanitation Condition,Dirty Condition,66.67,1.01,87.18
+61,39,40.76,-73.95,Queens,Street Light Condition,Street Light Condition,79.49,0.0,100.0
+25,37,40.71,-73.75,Queens,"Water, Sewer & Drainage",Water System,62.16,0.03,78.38
+16,37,40.73,-73.88,Queens,"Water, Sewer & Drainage",Water System,70.27,0.02,86.49
+48,37,40.68,-73.91,Brooklyn,Street / Road Condition,Street Condition,35.14,0.73,29.73
+40,37,40.75,-73.94,Queens,Street Light Condition,Street Light Condition,40.54,0.01,51.35
+31,35,40.67,-73.95,Brooklyn,"Water, Sewer & Drainage",Water System,60.0,0.06,71.43
+33,35,40.64,-74.01,Brooklyn,"Water, Sewer & Drainage",Water System,40.0,0.03,71.43
+29,32,40.66,-73.96,Brooklyn,Waste & Sanitation Condition,Dirty Condition,50.0,0.86,84.38
+56,32,40.78,-73.98,Manhattan,Street / Road Condition,Street Condition,40.62,1.6,62.5
+54,32,40.71,-73.9,Queens,"Water, Sewer & Drainage",Water System,81.25,0.02,87.5
+37,32,40.87,-73.9,Bronx,Waste & Sanitation Condition,Dirty Condition,65.62,0.55,100.0
+42,31,40.7,-74.0,Brooklyn,"Water, Sewer & Drainage",Water System,83.87,0.01,87.1
+43,31,40.72,-73.99,Manhattan,Waste & Sanitation Condition,Traffic Signal Condition,41.94,0.64,38.71
+58,31,40.76,-73.77,Queens,"Water, Sewer & Drainage",Water System,58.06,0.11,67.74
+36,30,40.76,-73.79,Queens,"Water, Sewer & Drainage",Water System,83.33,0.03,96.67
+60,30,40.75,-73.87,Queens,Traffic Signals & Street Signs,Traffic Signal Condition,56.67,0.27,53.33
+28,30,40.84,-73.89,Bronx,Waste & Sanitation Condition,Dirty Condition,76.67,0.61,86.67
+13,30,40.71,-73.92,Brooklyn,"Water, Sewer & Drainage",Water System,53.33,0.04,80.0
+44,29,40.76,-73.82,Queens,"Water, Sewer & Drainage",Water System,65.52,0.09,72.41
+32,29,40.84,-73.85,Bronx,Waste & Sanitation Condition,Dirty Condition,37.93,1.55,62.07
+23,29,40.71,-73.78,Queens,Traffic Signals & Street Signs,Street Sign - Dangling,17.24,5.92,79.31
+27,29,40.68,-73.98,Brooklyn,Waste & Sanitation Condition,Dirty Condition,37.93,0.8,48.28
+34,29,40.66,-73.94,Brooklyn,"Water, Sewer & Drainage",Water System,58.62,0.04,51.72
+20,28,40.8,-73.96,Manhattan,Street / Road Condition,Street Condition,50.0,0.8,53.57
+65,28,40.73,-74.0,Manhattan,Waste & Sanitation Condition,Street Condition,39.29,0.79,28.57
+39,28,40.87,-73.89,Bronx,Waste & Sanitation Condition,Illegal Dumping,57.14,1.64,64.29
+5,27,40.74,-73.88,Queens,"Water, Sewer & Drainage",Water System,40.74,0.09,62.96
+53,27,40.72,-74.0,Manhattan,Waste & Sanitation Condition,Dirty Condition,48.15,0.58,70.37
+66,27,40.69,-73.98,Brooklyn,"Water, Sewer & Drainage",Water System,55.56,0.26,70.37
+8,26,40.75,-73.94,Queens,Street Light Condition,Street Light Condition,42.31,2.2,76.92
+22,26,40.7,-73.81,Queens,Waste & Sanitation Condition,Street Condition,19.23,3.79,46.15
+38,26,40.76,-73.83,Queens,Traffic Signals & Street Signs,Traffic Signal Condition,76.92,0.08,84.62
+52,26,40.58,-74.0,Brooklyn,"Water, Sewer & Drainage",Water System,19.23,1.45,84.62
+59,26,40.51,-74.24,Staten Island,"Water, Sewer & Drainage",Water System,69.23,0.01,92.31
+55,26,40.77,-73.93,Queens,"Water, Sewer & Drainage",Water System,53.85,0.02,76.92
+51,25,40.83,-73.89,Bronx,Traffic Signals & Street Signs,Traffic Signal Condition,48.0,0.61,52.0
+57,25,40.8,-73.97,Manhattan,Waste & Sanitation Condition,Dirty Condition,56.0,0.4,52.0
+64,25,40.76,-73.83,Queens,"Water, Sewer & Drainage",Water System,56.0,0.48,36.0
+67,25,40.81,-73.94,Manhattan,Waste & Sanitation Condition,Street Sweeping Complaint,56.0,1.25,80.0
+62,5,40.77,-73.93,Queens,Waste & Sanitation Condition,Missed Collection,40.0,1.1,80.0

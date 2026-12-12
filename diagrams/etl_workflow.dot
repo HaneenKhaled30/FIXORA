@@ -1,0 +1,24 @@
+digraph etl {
+rankdir=LR; nodesep=0.35; ranksep=0.6; fontname="Helvetica";
+node [shape=box style="rounded,filled" fontname="Helvetica" fontsize=11 fillcolor="#F4F4F4"];
+edge [fontname="Helvetica" fontsize=10];
+labelloc=t; fontsize=20; label="FIXORA ETL Workflow (Stage 2, real NYC 311 data)";
+subgraph cluster_src { label="Sources (real data)"; style="rounded,filled"; fillcolor="#FFF8E1"; color="#999999";
+  a1 [label="nyc311_erm2-nwe9_2025-01_raw.csv\nNYC Open Data, 348,241 records"];
+  a3 [label="reference CSV files\n(category scope map, status, borough)"]; }
+subgraph cluster_ext { label="Extract  (extract.py, profile_source.py)"; style="rounded,filled"; fillcolor="#E3F2FD"; color="#999999";
+  b1 [label="Verify 12 columns, record count,\nkeys and date coverage"]; b2 [label="Read all values as text"]; b1 -> b2; }
+subgraph cluster_trf { label="Transform  (transform.py)"; style="rounded,filled"; fillcolor="#E8F5E9"; color="#999999";
+  c1 [label="Standardize text\ndrop duplicate keys"]; c2 [label="Scope filter:\ncomplaint type -> FIXORA category"];
+  c3 [label="Validate dates, coordinates, borough,\nZIP, status, agency"]; c4 [label="Status / closed_date rules\nresolution duration"];
+  c5 [label="Grid cell, recurrence flag,\noutlier flags"]; c1 -> c2 -> c3 -> c4 -> c5; }
+subgraph cluster_out { label="Outputs"; style="rounded,filled"; fillcolor="#F3E5F5"; color="#999999";
+  d1 [label="fixora_issues_cleaned.csv" shape=cylinder]; d2 [label="reject_log.csv" shape=cylinder];
+  d3 [label="transform_audit_log.csv" shape=cylinder]; d4 [label="out_of_scope_summary.csv" shape=cylinder]; }
+subgraph cluster_ld { label="Load  (load.py)"; style="rounded,filled"; fillcolor="#FFEBEE"; color="#999999";
+  e1 [label="1 DDL: create tables"]; e2 [label="2 Seed Dim_Status,\nDim_Date row 0"]; e3 [label="3 Dim_Date calendar"];
+  e4 [label="4 Dim_Location, Dim_Issue_Category,\nDim_Department"]; e5 [label="5 Fact_Urban_Issues\n(surrogate key lookup)"]; e1 -> e2 -> e3 -> e4 -> e5; }
+f [label="Data warehouse\n(star schema)" shape=cylinder fillcolor="#C8E6C9"];
+g [label="Validation and reports\nintegrity checks, KPI queries,\ndata quality, sufficiency, ETL execution" fillcolor="#FFE0B2"];
+a1 -> b1; b2 -> c1; a3 -> c2; c5 -> d1; c5 -> d2; c5 -> d3; c2 -> d4; d1 -> e1; e5 -> f; f -> g;
+}

@@ -1,0 +1,471 @@
+{
+ "intro": "17 insights from the saved Stage 1-5 results. Every number is read from a project file and each insight lists its source files. [Verified] marks a figure or comparison read directly from those files; [Interpretation] marks our reading of them. Recommendations are proposals for review: the data hold no cost, severity, staffing or target information.",
+ "groups": [
+  {
+   "name": "Demand: what is reported, where and when",
+   "ids": [
+    "I-01",
+    "I-02",
+    "I-03"
+   ]
+  },
+  {
+   "name": "Resolution performance",
+   "ids": [
+    "I-04",
+    "I-10"
+   ]
+  },
+  {
+   "name": "Delay: where it concentrates",
+   "ids": [
+    "I-05",
+    "I-06",
+    "I-07",
+    "I-08",
+    "I-09"
+   ]
+  },
+  {
+   "name": "Recurrence, open requests and hotspots",
+   "ids": [
+    "I-11",
+    "I-12",
+    "I-13",
+    "I-14"
+   ]
+  },
+  {
+   "name": "What data mining adds",
+   "ids": [
+    "I-15",
+    "I-16"
+   ]
+  },
+  {
+   "name": "Data and decision limits",
+   "ids": [
+    "I-17"
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "I-01",
+   "group": "Demand: what is reported, where and when",
+   "title": "Two categories carry more than half of the requests",
+   "tag": "Verified",
+   "finding": "Waste & Sanitation and Water & Drainage together account for 53.3% of the 35,164 requests; Street / Road and Traffic Signals follow, and Sidewalk / Curb and Street Light are the smallest.",
+   "evidence": [
+    {
+     "text": "Requests by category: Waste & Sanitation 10,575 (30.1%); Water & Drainage 8,156 (23.2%); Street / Road 5,752 (16.4%); Traffic Signals 5,383 (15.3%); Sidewalk / Curb 2,711 (7.7%); Street Light 2,587 (7.4%)",
+     "source": "reports/stage4/eda_console_output.txt"
+    },
+    {
+     "text": "Total reported issues (K1): 35,164",
+     "source": "reports/kpi_validation_results.md"
+    }
+   ],
+   "recommendation": "When reading any total, read the category split next to it. Track the two largest categories first when more months are added.",
+   "limitation": "One month only: seasonal differences between categories cannot be assessed."
+  },
+  {
+   "id": "I-02",
+   "group": "Demand: what is reported, where and when",
+   "title": "Brooklyn and Queens receive the most requests, but totals are not service levels",
+   "tag": "Verified",
+   "finding": "Brooklyn (33.3%) and Queens (30.0%) lead; Manhattan, the Bronx and Staten Island follow. The Unspecified borough holds 43 requests.",
+   "evidence": [
+    {
+     "text": "Requests per borough (K7): Brooklyn 11,723; Queens 10,555; Manhattan 5,038; Bronx 4,665; Staten Island 3,140; Unspecified 43",
+     "source": "database/kpi_validation_queries.sql"
+    }
+   ],
+   "recommendation": "Compare boroughs on rates inside the same category (delay, recurrence, still open), not on totals.",
+   "limitation": "The project holds no population, road-length or asset data, so request totals cannot be read as a measure of need or of service quality."
+  },
+  {
+   "id": "I-03",
+   "group": "Demand: what is reported, where and when",
+   "title": "Requests follow the working day and the working week",
+   "tag": "Verified",
+   "finding": "Requests peak at 14:00 (3,033 requests) and 72.5% are created between 07:00 and 16:59. Weekdays average 1,151 to 1,389 requests a day; Saturday and Sunday average 797 and 817.",
+   "evidence": [
+    {
+     "text": "Peak hour, 07:00-16:59 share, weekday averages",
+     "source": "reports/stage4/eda_console_output.txt"
+    },
+    {
+     "text": "Hour and weekday figures recomputed from the Stage 4 feature table (same values as the Stage 4 output)",
+     "source": "data/mining/mining_features.csv"
+    }
+   ],
+   "recommendation": "Keep the hour and weekday views as the demand profile in the dashboard. Draw no staffing conclusion from them.",
+   "limitation": "Crew, call-handling and staffing data are not in the project; the profile shows when requests are created, not how much work they create."
+  },
+  {
+   "id": "I-04",
+   "group": "Resolution performance",
+   "title": "Almost every request is closed, but the average hides a long tail",
+   "tag": "Verified",
+   "finding": "97.73% of requests are closed (34,366 of 35,164). The average resolution time is 7.86 days but the median is 1.1 days, and 85.19% of closed requests are closed within 7 days. 797 requests are open (K2); 798 are not closed, including 1 with an Unspecified status.",
+   "evidence": [
+    {
+     "text": "Delayed over 7 days among closed requests: 14.8% (5,088 / 34,366)",
+     "source": "reports/data_sufficiency_report.md"
+    },
+    {
+     "text": "Delayed over 7 days among all requests: 14.5% (5,088 / 35,164; the basis used for association-rule support)",
+     "source": "reports/stage5/mining_console_output.txt"
+    },
+    {
+     "text": "Median 26.77 hours; 90th percentile 239 hours; 1,665 requests took more than 30 days and 588 more than 90 days",
+     "source": "reports/stage4/eda_console_output.txt"
+    }
+   ],
+   "recommendation": "Always report the median and the share closed within 7 days beside the average, and give both delay shares with their denominators.",
+   "limitation": "Closed does not necessarily mean physically fixed. The export date is not documented, so the open count may be out of date. The 7-day threshold is a team choice, not an official target."
+  },
+  {
+   "id": "I-05",
+   "group": "Delay: where it concentrates",
+   "title": "Sidewalk / Curb and Street Light are far slower than the other categories",
+   "tag": "Verified",
+   "finding": "51.8% of closed Sidewalk / Curb requests and 43.1% of closed Street Light requests took more than 7 days, against 3.7% to 13.6% for the other four categories. The two categories hold 14.5% of closed requests but 46.8% of all delayed requests.",
+   "evidence": [
+    {
+     "text": "Closed requests, median days and share delayed by category: Sidewalk / Curb n=2,658, median 7.15 d, 51.8%; Street Light n=2,323, median 5.96 d, 43.1%; Water & Drainage n=7,881, median 0.12 d, 13.6%; Traffic Signals n=5,348, median 0.22 d, 11.6%; Waste & Sanitation n=10,490, median 1.56 d, 7.7%; Street / Road n=5,666, median 1.01 d, 3.7%",
+     "source": "reports/stage4/resolution_by_category_name.csv"
+    },
+    {
+     "text": "Delayed requests in the two categories: 2,379 of 5,088",
+     "source": "data/mining/mining_features.csv"
+    }
+   ],
+   "recommendation": "Start process reviews with these two categories and ask which steps hold a request after day 7. The data show where requests are slow, not why.",
+   "limitation": "No process, crew or material data are in the project, so the cause cannot be identified from the data."
+  },
+  {
+   "id": "I-06",
+   "group": "Delay: where it concentrates",
+   "title": "One DPR program explains a large part of the Sidewalk / Curb delay",
+   "tag": "Verified",
+   "finding": "All 507 closed DPR requests in this category are one complaint type (Root/Sewer/Sidewalk Condition). 95.1% of them took more than 7 days (median 41.97 days). They are 19.1% of closed Sidewalk / Curb requests but 35.0% of its delayed requests.",
+   "evidence": [
+    {
+     "text": "DPR: 507 closed, 95.1% delayed, median 41.97 days",
+     "source": "reports/stage4/resolution_by_department_code.csv"
+    },
+    {
+     "text": "Rule 'Department_Code=DPR -> Delayed over 7 days': confidence 0.86, lift 5.95",
+     "source": "reports/stage5/association_rules_all_target_rules.csv"
+    },
+    {
+     "text": "Sidewalk / Curb closed requests: DOT 2,151, DPR 507",
+     "source": "data/mining/mining_features.csv"
+    }
+   ],
+   "recommendation": "Report DPR's sidewalk program separately from DOT's sidewalk requests, and ask DPR how these requests are handled.",
+   "limitation": "The data do not say whether DPR's requests follow a scheduled-work process."
+  },
+  {
+   "id": "I-07",
+   "group": "Delay: where it concentrates",
+   "title": "Sidewalk delay is not only a DPR effect",
+   "tag": "Interpretation",
+   "finding": "Without DPR, DOT's own closed Sidewalk / Curb requests are still 41.6% delayed (895 of 2,151). Our reading: the DPR program raises the category figure, but a delay problem remains for DOT sidewalk and curb requests.",
+   "evidence": [
+    {
+     "text": "DOT Sidewalk / Curb: 2,151 closed, 41.6% delayed",
+     "source": "data/mining/mining_features.csv"
+    },
+    {
+     "text": "DOT overall: 15,445 closed, 17.6% delayed",
+     "source": "reports/stage4/resolution_by_department_code.csv"
+    }
+   ],
+   "recommendation": "Review DOT sidewalk and curb requests as their own stream, in addition to the DPR question in I-06.",
+   "limitation": "This is a reading of the figures; the data do not explain the delay."
+  },
+  {
+   "id": "I-08",
+   "group": "Delay: where it concentrates",
+   "title": "What is reported matters far more than where or when",
+   "tag": "Verified",
+   "finding": "The effect of the complaint type on resolution time is large (epsilon-squared 0.354); category (0.244) and agency (0.126) are also clearly above zero, while borough (0.002), time of day (0.005) and weekday (0.005) are negligible. A model with location and time only reaches a test ROC-AUC of 0.609, against 0.895 with the issue type.",
+   "evidence": [
+    {
+     "text": "Kruskal-Wallis on log duration: epsilon-squared: complaint type 0.354, category 0.244, agency 0.126, borough 0.002, hour band 0.005, weekday 0.005",
+     "source": "reports/stage4/statistical_tests.csv"
+    },
+    {
+     "text": "Chi-square on delayed, Cramer's V: category 0.396, agency 0.300, borough 0.056",
+     "source": "reports/stage4/statistical_tests.csv"
+    },
+    {
+     "text": "Robustness: where/when only versus all features",
+     "source": "reports/stage5/classification_robustness.csv"
+    }
+   ],
+   "recommendation": "Look for explanations in the type of request and the process behind it, not in the borough or the hour. Keep the borough and time views as monitoring tools.",
+   "limitation": "With about 34,000 requests almost every p-value is tiny, so only the effect sizes are interpreted. One month may hide borough differences."
+  },
+  {
+   "id": "I-09",
+   "group": "Delay: where it concentrates",
+   "title": "A short list of category and borough segments holds the delay",
+   "tag": "Verified",
+   "finding": "The highest delay shares are Street Light in Staten Island and Sidewalk / Curb in Staten Island, Queens and Brooklyn; by number of delayed requests the largest segments are in Brooklyn and Queens.",
+   "evidence": [
+    {
+     "text": "Highest delay share: Street Light - Staten Island 85.2% (n=196); Sidewalk / Curb - Staten Island 66.7% (n=162); Sidewalk / Curb - Queens 54.3% (n=845); Sidewalk / Curb - Brooklyn 54.0% (n=1,021); Street Light - Brooklyn 52.1% (n=633)",
+     "source": "reports/stage5/delay_risk_segments.csv"
+    },
+    {
+     "text": "Most delayed requests: Water & Drainage - Queens 558 of 2,846; Sidewalk / Curb - Brooklyn 551 of 1,021; Sidewalk / Curb - Queens 459 of 845",
+     "source": "reports/stage5/delay_risk_segments.csv"
+    }
+   ],
+   "recommendation": "Use these segments as the first review list: the high-volume ones first (Brooklyn and Queens), then the small but extreme Staten Island segments.",
+   "limitation": "The Staten Island segments rest on fewer than 200 closed requests each; one month cannot show whether they persist."
+  },
+  {
+   "id": "I-10",
+   "group": "Resolution performance",
+   "title": "Same-minute closures may be administrative",
+   "tag": "Interpretation",
+   "finding": "1,072 requests (3.1% of closed) were closed in the same minute they were created, almost all at DEP (9.4% of its closed requests) and DOT (2.1%). Our reading: they look like administrative closures rather than field work, so they lower the DEP and DOT averages.",
+   "evidence": [
+    {
+     "text": "Same-minute closures by agency: DEP 9.4%, DOT 2.1%, DPR 0.0%, DSNY 0.0%",
+     "source": "reports/stage4/eda_console_output.txt"
+    },
+    {
+     "text": "Removing them leaves 33,294 closed requests and moves the test ROC-AUC from 0.8947 to 0.8970",
+     "source": "reports/stage5/classification_robustness.csv"
+    }
+   ],
+   "recommendation": "Ask DEP and DOT what these closures represent. Until then quote resolution time with and without them.",
+   "limitation": "The data do not say why a request was closed in the same minute."
+  },
+  {
+   "id": "I-11",
+   "group": "Recurrence, open requests and hotspots",
+   "title": "Water, traffic-signal and waste requests recur most; Manhattan more than Staten Island",
+   "tag": "Verified",
+   "finding": "24.46% of the 33,130 requests with a known location are recurring. By category: Water & Drainage 36.1%, Traffic Signals 27.3%, Waste & Sanitation 24.1%, Street / Road 17.1%, Street Light 12.5%, Sidewalk / Curb 8.5%. By borough, from 28.7% in Manhattan to 18.9% in Staten Island.",
+   "evidence": [
+    {
+     "text": "Recurring share by category and borough",
+     "source": "reports/stage4/eda_console_output.txt"
+    },
+    {
+     "text": "Recurring: 8,103 of 33,130 (K8)",
+     "source": "reports/kpi_validation_results.md"
+    },
+    {
+     "text": "Recurring requests are more often delayed (chi-square, Cramer's V 0.142)",
+     "source": "reports/stage4/statistical_tests.csv"
+    }
+   ],
+   "recommendation": "Use the recurring share by category and borough as a review flag, starting with water and sewer and traffic signals.",
+   "limitation": "Recurrence is defined as a closed request of the same category at the same grid cell (about 100 m) in the previous 30 days; see I-12."
+  },
+  {
+   "id": "I-12",
+   "group": "Recurrence, open requests and hotspots",
+   "title": "The January recurrence rate is probably an under-count, so only comparisons inside the month are safe",
+   "tag": "Interpretation",
+   "finding": "The daily recurrence rate rises from 3.0% on 1 January to 41.1% on 31 January. Our reading: at least part of the rise comes from the 30-day look-back, which has no earlier history at the start of the month; early days are then under-counted and the monthly average of 24.46% may understate a full-month level.",
+   "evidence": [
+    {
+     "text": "Daily recurrence rate: 1 Jan 3.0%, 3 Jan 9.1%, 7 Jan 15.2%, 14 Jan 24.4%, 21 Jan 27.9%, 31 Jan 41.1%",
+     "source": "data/mining/mining_features.csv"
+    },
+    {
+     "text": "Definition of the recurrence flag: same category, same grid cell (about 100 m), closed within the previous 30 days",
+     "source": "README.md"
+    }
+   ],
+   "recommendation": "Compare categories and boroughs, not days. Load the previous month before the recurrence rate is used as a trend or a target.",
+   "limitation": "Stage 4 and Stage 5 results were not changed; they use this definition as saved."
+  },
+  {
+   "id": "I-13",
+   "group": "Recurrence, open requests and hotspots",
+   "title": "Still-open requests are concentrated in Street Light and Water",
+   "tag": "Verified",
+   "finding": "264 of the 797 open requests are Street Light (10.2% of that category) and 275 are Water & Drainage (3.4%). By borough the open share is highest in the Bronx (4.4%) against 1.8% to 2.1% elsewhere.",
+   "evidence": [
+    {
+     "text": "Open share by category: Street Light 10.20%, Water & Drainage 3.37%, Sidewalk / Curb 1.92%, Street / Road 1.50%, Waste & Sanitation 0.80%, Traffic Signals 0.65%",
+     "source": "reports/stage4/eda_console_output.txt"
+    },
+    {
+     "text": "Open requests by category: Sidewalk / Curb 52, Street / Road 86, Street Light 264, Traffic Signals 35, Waste & Sanitation 85, Water & Drainage 275",
+     "source": "data/mining/mining_features.csv"
+    }
+   ],
+   "recommendation": "Re-extract the data with a documented export date and check the street-light and water requests before calling them a backlog.",
+   "limitation": "Requests open at export may have been closed since; the export date is not documented."
+  },
+  {
+   "id": "I-14",
+   "group": "Recurrence, open requests and hotspots",
+   "title": "Hotspots hold a small share of requests, and two stand out",
+   "tag": "Verified",
+   "finding": "DBSCAN (150 m, at least 25 requests) found 68 hotspots holding 3,060 requests, 9.2% of the 33,130 requests with coordinates. The largest is in Brooklyn (hotspot 9: 281 requests, 63.7% Water & Drainage, 44.5% recurring); the second largest is in the Bronx (hotspot 1: 129 requests, 83.7% Waste & Sanitation, mostly Illegal Dumping, 58.1% recurring).",
+   "evidence": [
+    {
+     "text": "Hotspots by main category: Water & Drainage 34, Waste & Sanitation 22, Traffic Signals 5, Street / Road 4, Street Light 3",
+     "source": "reports/stage5/spatial_hotspots_dbscan.csv"
+    },
+    {
+     "text": "Hotspots by borough: Queens 24, Brooklyn 23, Manhattan 12, Bronx 7, Staten Island 2",
+     "source": "reports/stage5/spatial_hotspots_dbscan.csv"
+    },
+    {
+     "text": "DBSCAN settings and the share of located requests inside hotspots",
+     "source": "reports/stage5/mining_console_output.txt"
+    }
+   ],
+   "recommendation": "Use the 68 hotspots as an inspection shortlist, largest first, and check whether the same physical problem returns.",
+   "limitation": "The 150 m and 25-request settings are team choices. Hotspots are a saved result and were not re-computed. Requests without coordinates are not in the map."
+  },
+  {
+   "id": "I-15",
+   "group": "What data mining adds",
+   "title": "Delay can be flagged from the type of request, which is a screening aid only",
+   "tag": "Verified",
+   "finding": "Gradient boosting reaches a test ROC-AUC of 0.8947 and PR-AUC of 0.6729, against a PR-AUC of 0.1480 for always predicting not delayed. At its default threshold it is 79.2% precise and finds 41.6% of the delayed requests. The most important inputs are the descriptor (0.1069), the complaint type (0.0873) and the category (0.0831).",
+   "evidence": [
+    {
+     "text": "Model comparison on the test set",
+     "source": "reports/stage5/classification_model_comparison.csv"
+    },
+    {
+     "text": "Permutation importance (drop in test ROC-AUC)",
+     "source": "reports/stage5/classification_permutation_importance.csv"
+    },
+    {
+     "text": "Robustness settings",
+     "source": "reports/stage5/classification_robustness.csv"
+    }
+   ],
+   "recommendation": "Use the result to see which request types are slow, not to rank agencies or people, and not to judge single requests.",
+   "limitation": "The test set comes from the same month as the training data, so performance on later months is unknown. The model predicts which requests are slow; it does not explain why."
+  },
+  {
+   "id": "I-16",
+   "group": "What data mining adds",
+   "title": "ZIP segments and association rules mostly confirm what the category and agency tables already show",
+   "tag": "Verified",
+   "finding": "The best ZIP segmentation (3 groups) has a silhouette of 0.132, which is weak. The strongest rules by lift link DPR to delay (up to 6.00), already visible in I-06; the recurrence rules, mostly about DEP, reach a lift of 1.66 (for example Queens and DEP).",
+   "evidence": [
+    {
+     "text": "ZIP segmentation silhouette",
+     "source": "reports/stage5/mining_console_output.txt"
+    },
+    {
+     "text": "Strong rules: 22 of 185 target rules",
+     "source": "reports/stage5/association_rules_strong.csv"
+    },
+    {
+     "text": "Base rates among all 35,164 requests: delayed 14.5%, recurring 23.0%",
+     "source": "reports/stage5/mining_console_output.txt"
+    }
+   ],
+   "recommendation": "Do not base a decision on the ZIP segments or the rules alone.",
+   "limitation": "Rule support is measured over all 35,164 requests; the rules describe co-occurrence, not cause."
+  },
+  {
+   "id": "I-17",
+   "group": "Data and decision limits",
+   "title": "What the data cannot support",
+   "tag": "Verified",
+   "finding": "The source has no severity, cost, duplicate or free-text field, and the project holds no staffing, crew or budget data. It covers one month in one city. The export date is not documented, 2,034 requests (5.8%) have no coordinates, and the 7-day threshold is a team choice. For these reasons this report makes no recommendation about budgets, staffing or targets.",
+   "evidence": [
+    {
+     "text": "Severity, cost, duplicate and text analyses are not possible; the data are not enough for long-term trends",
+     "source": "reports/data_sufficiency_report.md"
+    },
+    {
+     "text": "Targets for the indicators were intentionally not set",
+     "source": "docs/stage1_report.md"
+    }
+   ],
+   "recommendation": "Next data steps: add months (including one before the period, for recurrence), document the export date, ask agencies whether 7 days is a meaningful threshold, and add capacity or cost data if they exist.",
+   "limitation": "Recommendations here are proposals for review and need validation with the agencies."
+  }
+ ],
+ "recs": [
+  {
+   "id": "R1",
+   "text": "Review the closure process for Sidewalk / Curb and Street Light requests",
+   "based": "I-05, I-09",
+   "level": "Verified",
+   "size": "Together they hold 46.8% of all delayed requests",
+   "need": "Process information from the agencies that handle these requests (why they wait after day 7)"
+  },
+  {
+   "id": "R2",
+   "text": "Report DPR's sidewalk program apart from DOT sidewalk and curb requests, and review both",
+   "based": "I-06, I-07",
+   "level": "Verified / Interpretation",
+   "size": "DPR: 95.1% delayed; DOT sidewalk and curb: 41.6%",
+   "need": "Whether DPR's requests follow a scheduled-work process"
+  },
+  {
+   "id": "R3",
+   "text": "Use the 68 saved hotspots as an inspection shortlist, starting with Brooklyn hotspot 9 and Bronx hotspot 1",
+   "based": "I-14",
+   "level": "Verified",
+   "size": "3,060 requests in 68 hotspots",
+   "need": "A field check that the same physical problem returns"
+  },
+  {
+   "id": "R4",
+   "text": "Report the median and the share closed within 7 days beside the average, with both delay shares and their denominators",
+   "based": "I-04",
+   "level": "Verified",
+   "size": "Average 7.86 days, median 1.1 days",
+   "need": "Nothing further"
+  },
+  {
+   "id": "R5",
+   "text": "Ask DEP and DOT what same-minute closures represent, and quote resolution time with and without them",
+   "based": "I-10",
+   "level": "Interpretation",
+   "size": "1,072 same-minute closures",
+   "need": "Agency explanation"
+  },
+  {
+   "id": "R6",
+   "text": "Use the recurring share by category and borough as a review flag, and fix the look-back before using it as a trend",
+   "based": "I-11, I-12",
+   "level": "Verified / Interpretation",
+   "size": "Water and sewer 36.1%; daily rate 3.0% to 41.1%",
+   "need": "The month before the period"
+  },
+  {
+   "id": "R7",
+   "text": "Treat the model, the ZIP segments and the rules as screening aids, and validate the model on later months",
+   "based": "I-15, I-16",
+   "level": "Verified",
+   "size": "Test ROC-AUC 0.8947; ZIP silhouette 0.132",
+   "need": "More months of data"
+  },
+  {
+   "id": "R8",
+   "text": "Improve the data: more months, a documented export date, agency view on the 7-day threshold, capacity or cost data if available",
+   "based": "I-13, I-17",
+   "level": "Verified",
+   "size": "797 open requests; export date unknown",
+   "need": "Agency input and a new extract"
+  }
+ ],
+ "key": {
+  "total": 35164,
+  "period": "January 2025"
+ }
+}
