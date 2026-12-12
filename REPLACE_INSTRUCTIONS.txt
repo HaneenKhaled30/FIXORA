@@ -1,0 +1,18 @@
+FIXORA dashboard - complete replacement folder
+==============================================
+This ZIP contains the COMPLETE dashboard folder (all seven views, modules, assets, photographs, config, tests and the
+backup of the files that were edited in the UI cleanup). It does not contain the project data (database, reports, ...):
+those stay in your project and are not touched.
+
+1. Close the running app (Ctrl+C in the terminal).
+2. In your project folder (the one that contains database\, data\, reports\ ...), RENAME your current dashboard folder,
+   for example:  dashboard  ->  dashboard_old   (do not delete it).
+3. Unzip this file into the project folder so that you get  <project>\dashboard\app.py  and  <project>\dashboard\views\home.py
+   (the ZIP already contains the folder named "dashboard"; do not create an extra folder level).
+4. Check the folder before launching (standard Python only):
+       python dashboard\tests\check_dashboard_integrity.py
+   It must end with "6 passed, 0 failed".
+5. Launch exactly as before (your virtual environment active):
+       streamlit run dashboard\app.py
+   or  .\dashboard\run_fixora.ps1
+6. If anything is wrong, close the app, delete the new dashboard folder and rename dashboard_old back to dashboard.
